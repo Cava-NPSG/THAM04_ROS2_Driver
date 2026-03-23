@@ -1,0 +1,29 @@
+[0.010s] Invoking command in '/home/znb00175/桌面/RTK/tham04_rtk_ros2/build/tham04_rtk_ros2': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/znb00175/桌面/RTK/tham04_rtk_ros2/build/tham04_rtk_ros2 -- -j24 -l24
+[0.054s] [35m[1mConsolidate compiler generated dependencies of target rtk_node[0m
+[0.077s] [ 25%] [32mBuilding CXX object CMakeFiles/rtk_node.dir/src/serial_port.cpp.o[0m
+[0.077s] [ 50%] [32mBuilding CXX object CMakeFiles/rtk_node.dir/src/rtk_node.cpp.o[0m
+[2.793s] [ 75%] [32m[1mLinking CXX executable rtk_node[0m
+[3.682s] [100%] Built target rtk_node
+[3.692s] Invoked command in '/home/znb00175/桌面/RTK/tham04_rtk_ros2/build/tham04_rtk_ros2' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/znb00175/桌面/RTK/tham04_rtk_ros2/build/tham04_rtk_ros2 -- -j24 -l24
+[3.700s] Invoking command in '/home/znb00175/桌面/RTK/tham04_rtk_ros2/build/tham04_rtk_ros2': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/znb00175/桌面/RTK/tham04_rtk_ros2/build/tham04_rtk_ros2
+[3.705s] -- Install configuration: ""
+[3.705s] -- Installing: /home/znb00175/桌面/RTK/tham04_rtk_ros2/install/tham04_rtk_ros2/lib/tham04_rtk_ros2/rtk_node
+[3.706s] -- Set runtime path of "/home/znb00175/桌面/RTK/tham04_rtk_ros2/install/tham04_rtk_ros2/lib/tham04_rtk_ros2/rtk_node" to ""
+[3.707s] -- Up-to-date: /home/znb00175/桌面/RTK/tham04_rtk_ros2/install/tham04_rtk_ros2/share/tham04_rtk_ros2/launch
+[3.707s] -- Installing: /home/znb00175/桌面/RTK/tham04_rtk_ros2/install/tham04_rtk_ros2/share/tham04_rtk_ros2/launch/rtk_launch.py
+[3.707s] -- Up-to-date: /home/znb00175/桌面/RTK/tham04_rtk_ros2/install/tham04_rtk_ros2/share/ament_index/resource_index/package_run_dependencies/tham04_rtk_ros2
+[3.707s] -- Up-to-date: /home/znb00175/桌面/RTK/tham04_rtk_ros2/install/tham04_rtk_ros2/share/ament_index/resource_index/parent_prefix_path/tham04_rtk_ros2
+[3.707s] -- Up-to-date: /home/znb00175/桌面/RTK/tham04_rtk_ros2/install/tham04_rtk_ros2/share/tham04_rtk_ros2/environment/ament_prefix_path.sh
+[3.707s] -- Up-to-date: /home/znb00175/桌面/RTK/tham04_rtk_ros2/install/tham04_rtk_ros2/share/tham04_rtk_ros2/environment/ament_prefix_path.dsv
+[3.707s] -- Up-to-date: /home/znb00175/桌面/RTK/tham04_rtk_ros2/install/tham04_rtk_ros2/share/tham04_rtk_ros2/environment/path.sh
+[3.707s] -- Up-to-date: /home/znb00175/桌面/RTK/tham04_rtk_ros2/install/tham04_rtk_ros2/share/tham04_rtk_ros2/environment/path.dsv
+[3.707s] -- Up-to-date: /home/znb00175/桌面/RTK/tham04_rtk_ros2/install/tham04_rtk_ros2/share/tham04_rtk_ros2/local_setup.bash
+[3.707s] -- Up-to-date: /home/znb00175/桌面/RTK/tham04_rtk_ros2/install/tham04_rtk_ros2/share/tham04_rtk_ros2/local_setup.sh
+[3.707s] -- Up-to-date: /home/znb00175/桌面/RTK/tham04_rtk_ros2/install/tham04_rtk_ros2/share/tham04_rtk_ros2/local_setup.zsh
+[3.707s] -- Up-to-date: /home/znb00175/桌面/RTK/tham04_rtk_ros2/install/tham04_rtk_ros2/share/tham04_rtk_ros2/local_setup.dsv
+[3.707s] -- Installing: /home/znb00175/桌面/RTK/tham04_rtk_ros2/install/tham04_rtk_ros2/share/tham04_rtk_ros2/package.dsv
+[3.707s] -- Up-to-date: /home/znb00175/桌面/RTK/tham04_rtk_ros2/install/tham04_rtk_ros2/share/ament_index/resource_index/packages/tham04_rtk_ros2
+[3.707s] -- Up-to-date: /home/znb00175/桌面/RTK/tham04_rtk_ros2/install/tham04_rtk_ros2/share/tham04_rtk_ros2/cmake/tham04_rtk_ros2Config.cmake
+[3.707s] -- Up-to-date: /home/znb00175/桌面/RTK/tham04_rtk_ros2/install/tham04_rtk_ros2/share/tham04_rtk_ros2/cmake/tham04_rtk_ros2Config-version.cmake
+[3.708s] -- Up-to-date: /home/znb00175/桌面/RTK/tham04_rtk_ros2/install/tham04_rtk_ros2/share/tham04_rtk_ros2/package.xml
+[3.708s] Invoked command in '/home/znb00175/桌面/RTK/tham04_rtk_ros2/build/tham04_rtk_ros2' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/znb00175/桌面/RTK/tham04_rtk_ros2/build/tham04_rtk_ros2

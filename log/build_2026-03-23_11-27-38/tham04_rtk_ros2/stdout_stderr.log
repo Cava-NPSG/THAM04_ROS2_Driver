@@ -1,0 +1,1637 @@
+-- Found ament_cmake: 1.3.13 (/opt/ros/humble/share/ament_cmake/cmake)
+-- Found rclcpp: 16.0.18 (/opt/ros/humble/share/rclcpp/cmake)
+-- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+-- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)
+-- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+-- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+-- Found rmw_fastrtps_cpp: 6.2.10 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+-- Using RMW implementation 'rmw_fastrtps_cpp' as default
+-- Found sensor_msgs: 4.9.1 (/opt/ros/humble/share/sensor_msgs/cmake)
+-- Configuring done
+-- Generating done
+-- Build files have been written to: /home/znb00175/桌面/RTK/tham04_rtk_ros2/build/tham04_rtk_ros2
+[35m[1mConsolidate compiler generated dependencies of target rtk_node[0m
+[ 20%] [32mBuilding CXX object CMakeFiles/rtk_node.dir/src/serial_port.cpp.o[0m
+[ 40%] [32mBuilding CXX object CMakeFiles/rtk_node.dir/src/rtk_node.cpp.o[0m
+[ 60%] [32mBuilding CXX object CMakeFiles/rtk_node.dir/src/rtk_driver.cpp.o[0m
+[ 80%] [32mBuilding C object CMakeFiles/rtk_node.dir/home/znb00175/桌面/RTK/THAM04_RTK_RK3576_SDK/uart/uart.c.o[0m
+In file included from [01m[K/home/znb00175/桌面/RTK/THAM04_RTK_RK3576_SDK/uart/uart.c:2[m[K:
+[01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/Interface_rtk/th_rtk_interface.h:94:35:[m[K [01;35m[Kwarning: [m[Kmulti-line comment [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wcomment-Wcomment]8;;[m[K]
+   94 |     char Mode;                    [01;35m[K/[m[K/ 12.Positioning system Mode Indicator: \
+      |                                   [01;35m[K^[m[K
+[01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/Interface_rtk/th_rtk_interface.h:99:35:[m[K [01;35m[Kwarning: [m[Kmulti-line comment [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wcomment-Wcomment]8;;[m[K]
+   99 |     char Nav_status;              [01;35m[K/[m[K/ 13.Navigational status indicator: \
+      |                                   [01;35m[K^[m[K
+[01m[K/home/znb00175/桌面/RTK/THAM04_RTK_RK3576_SDK/uart/uart.c:[m[K In function ‘[01m[Ksend_signal[m[K’:
+[01m[K/home/znb00175/桌面/RTK/THAM04_RTK_RK3576_SDK/uart/uart.c:24:13:[m[K [01;35m[Kwarning: [m[Kvariable ‘[01m[Kret[m[K’ set but not used [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-but-set-variable-Wunused-but-set-variable]8;;[m[K]
+   24 |         int [01;35m[Kret[m[K;
+      |             [01;35m[K^~~[m[K
+[01m[K/home/znb00175/桌面/RTK/THAM04_RTK_RK3576_SDK/uart/uart.c:[m[K In function ‘[01m[KUARTSendData[m[K’:
+[01m[K/home/znb00175/桌面/RTK/THAM04_RTK_RK3576_SDK/uart/uart.c:54:29:[m[K [01;35m[Kwarning: [m[Kpointer targets in passing argument 2 of ‘[01m[KWriteFIFO[m[K’ differ in signedness [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpointer-sign-Wpointer-sign]8;;[m[K]
+   54 |         WriteFIFO(&tx_fifo, [01;35m[K(char*)uart_out[m[K, len);
+      |                             [01;35m[K^~~~~~~~~~~~~~~[m[K
+      |                             [01;35m[K|[m[K
+      |                             [01;35m[Kchar *[m[K
+In file included from [01m[K/home/znb00175/桌面/RTK/THAM04_RTK_RK3576_SDK/uart/uart.h:18[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/THAM04_RTK_RK3576_SDK/uart/uart.c:1[m[K:
+[01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/fifo/myfifo.h:23:62:[m[K [01;36m[Knote: [m[Kexpected ‘[01m[Kunsigned char *[m[K’ but argument is of type ‘[01m[Kchar *[m[K’
+   23 | extern void WriteFIFO(Struct_FIFO *pUserFIFO, [01;36m[Kunsigned char *pbuff[m[K, uint32_t size);
+      |                                               [01;36m[K~~~~~~~~~~~~~~~^~~~~[m[K
+[01m[K/home/znb00175/桌面/RTK/THAM04_RTK_RK3576_SDK/uart/uart.c:[m[K In function ‘[01m[Ksetuart[m[K’:
+[01m[K/home/znb00175/桌面/RTK/THAM04_RTK_RK3576_SDK/uart/uart.c:102:17:[m[K [01;35m[Kwarning: [m[Kimplicit declaration of function ‘[01m[Kdebug_output[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wimplicit-function-declaration-Wimplicit-function-declaration]8;;[m[K]
+  102 |                 [01;35m[Kdebug_output[m[K(RTK_LOCATION_ERRORMSG, NULL, 0, (char*)"Error %i from tcgetattr: %s\n", errno, strerror(errno));
+      |                 [01;35m[K^~~~~~~~~~~~[m[K
+In file included from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/rtk_driver.h:5[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/src/rtk_driver.cpp:1[m[K:
+[01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/Interface_rtk/th_rtk_interface.h:94:35:[m[K [01;35m[Kwarning: [m[Kmulti-line comment [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wcomment-Wcomment]8;;[m[K]
+   94 |     char Mode;                    [01;35m[K/[m[K/ 12.Positioning system Mode Indicator: \
+      |                                   [01;35m[K^[m[K
+[01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/Interface_rtk/th_rtk_interface.h:99:35:[m[K [01;35m[Kwarning: [m[Kmulti-line comment [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wcomment-Wcomment]8;;[m[K]
+   99 |     char Nav_status;              [01;35m[K/[m[K/ 13.Navigational status indicator: \
+      |                                   [01;35m[K^[m[K
+In file included from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/rtk_driver.h:5[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/src/rtk_node.cpp:3[m[K:
+[01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/Interface_rtk/th_rtk_interface.h:94:35:[m[K [01;35m[Kwarning: [m[Kmulti-line comment [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wcomment-Wcomment]8;;[m[K]
+   94 |     char Mode;                    [01;35m[K/[m[K/ 12.Positioning system Mode Indicator: \
+      |                                   [01;35m[K^[m[K
+[01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/Interface_rtk/th_rtk_interface.h:99:35:[m[K [01;35m[Kwarning: [m[Kmulti-line comment [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wcomment-Wcomment]8;;[m[K]
+   99 |     char Nav_status;              [01;35m[K/[m[K/ 13.Navigational status indicator: \
+      |                                   [01;35m[K^[m[K
+In file included from [01m[K/usr/include/c++/11/exception:153[m[K,
+                 from [01m[K/usr/include/c++/11/bits/std_thread.h:38[m[K,
+                 from [01m[K/usr/include/c++/11/thread:43[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/rtk_driver.h:7[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/src/rtk_driver.cpp:1[m[K:
+[01m[K/usr/include/c++/11/bits/exception_ptr.h:[m[K In member function ‘[01m[Kstd::__exception_ptr::exception_ptr::operator unsigned char() const[m[K’:
+[01m[K/usr/include/c++/11/bits/exception_ptr.h:156:16:[m[K [01;31m[Kerror: [m[Kinvalid conversion from ‘[01m[Kvoid*[m[K’ to ‘[01m[Kunsigned char[m[K’ [[01;31m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-fpermissive-fpermissive]8;;[m[K]
+  156 |       { return [01;31m[K_M_exception_object[m[K; }
+      |                [01;31m[K^~~~~~~~~~~~~~~~~~~[m[K
+      |                [01;31m[K|[m[K
+      |                [01;31m[Kvoid*[m[K
+In file included from [01m[K/usr/include/c++/11/exception:154[m[K,
+                 from [01m[K/usr/include/c++/11/bits/std_thread.h:38[m[K,
+                 from [01m[K/usr/include/c++/11/thread:43[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/rtk_driver.h:7[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/src/rtk_driver.cpp:1[m[K:
+[01m[K/usr/include/c++/11/bits/nested_exception.h:[m[K In member function ‘[01m[Kvoid std::nested_exception::rethrow_nested() const[m[K’:
+[01m[K/usr/include/c++/11/bits/nested_exception.h:69:11:[m[K [01;31m[Kerror: [m[Kinvalid user-defined conversion from ‘[01m[Kconst std::__exception_ptr::exception_ptr[m[K’ to ‘[01m[Kbool[m[K’ [[01;31m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-fpermissive-fpermissive]8;;[m[K]
+   69 |       if ([01;31m[K_M_ptr[m[K)
+      |           [01;31m[K^~~~~~[m[K
+In file included from [01m[K/usr/include/c++/11/exception:153[m[K,
+                 from [01m[K/usr/include/c++/11/bits/std_thread.h:38[m[K,
+                 from [01m[K/usr/include/c++/11/thread:43[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/rtk_driver.h:7[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/src/rtk_driver.cpp:1[m[K:
+[01m[K/usr/include/c++/11/bits/exception_ptr.h:155:16:[m[K [01;36m[Knote: [m[Kcandidate is: ‘[01m[Kstd::__exception_ptr::exception_ptr::operator unsigned char() const[m[K’ (near match)
+  155 |       explicit [01;36m[Koperator[m[K bool() const noexcept
+      |                [01;36m[K^~~~~~~~[m[K
+[01m[K/usr/include/c++/11/bits/exception_ptr.h:155:16:[m[K [01;36m[Knote: [m[K  return type ‘[01m[Kunsigned char[m[K’ of explicit conversion function cannot be converted to ‘[01m[Kbool[m[K’ with a qualification conversion
+In file included from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/rtcm3.h:6[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/Interface_rtk/th_rtk_interface.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/rtk_driver.h:5[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/src/rtk_driver.cpp:1[m[K:
+[01m[K/usr/include/c++/11/tuple:[m[K In static member function ‘[01m[Kstatic constexpr unsigned char std::__tuple_compare<_Tp, _Up, __i, __size>::__eq(const _Tp&, const _Up&)[m[K’:
+[01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/BaseSDC.h:15:14:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before ‘[01m[Kunsigned[m[K’
+   15 | #define bool [01;31m[Kunsigned[m[K char
+      |              [01;31m[K^~~~~~~~[m[K
+[01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/BaseSDC.h:15:14:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K;[m[K’ before ‘[01m[Kunsigned[m[K’
+[01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/BaseSDC.h:15:14:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before ‘[01m[Kunsigned[m[K’
+[01m[K/usr/include/c++/11/tuple:[m[K In static member function ‘[01m[Kstatic constexpr unsigned char std::__tuple_compare<_Tp, _Up, __i, __size>::__less(const _Tp&, const _Up&)[m[K’:
+[01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/BaseSDC.h:15:14:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before ‘[01m[Kunsigned[m[K’
+   15 | #define bool [01;31m[Kunsigned[m[K char
+      |              [01;31m[K^~~~~~~~[m[K
+[01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/BaseSDC.h:15:14:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K;[m[K’ before ‘[01m[Kunsigned[m[K’
+[01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/BaseSDC.h:15:14:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before ‘[01m[Kunsigned[m[K’
+[01m[K/usr/include/c++/11/bits/unique_ptr.h:[m[K In member function ‘[01m[Ktypename std::add_lvalue_reference<_Tp>::type std::unique_ptr<_Tp, _Dp>::operator*() const[m[K’:
+[01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/BaseSDC.h:15:14:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before ‘[01m[Kunsigned[m[K’
+   15 | #define bool [01;31m[Kunsigned[m[K char
+      |              [01;31m[K^~~~~~~~[m[K
+[01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/BaseSDC.h:15:14:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K)[m[K’ before ‘[01m[Kunsigned[m[K’
+In file included from [01m[K/usr/include/c++/11/string:38[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/serial_port.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/rtk_driver.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/src/rtk_driver.cpp:1[m[K:
+[01m[K/usr/include/c++/11/bits/unique_ptr.h:407:9:[m[K [01;36m[Knote: [m[Kto match this ‘[01m[K([m[K’
+  407 |         [01;36m[K__glibcxx_assert[m[K(get() != pointer());
+      |         [01;36m[K^~~~~~~~~~~~~~~~[m[K
+In file included from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/rtcm3.h:6[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/Interface_rtk/th_rtk_interface.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/rtk_driver.h:5[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/src/rtk_driver.cpp:1[m[K:
+[01m[K/usr/include/c++/11/bits/unique_ptr.h:[m[K In member function ‘[01m[Ktypename std::add_lvalue_reference<_Tp>::type std::unique_ptr<_Tp [], _Dp>::operator[](std::size_t) const[m[K’:
+[01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/BaseSDC.h:15:14:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before ‘[01m[Kunsigned[m[K’
+   15 | #define bool [01;31m[Kunsigned[m[K char
+      |              [01;31m[K^~~~~~~~[m[K
+[01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/BaseSDC.h:15:14:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K)[m[K’ before ‘[01m[Kunsigned[m[K’
+In file included from [01m[K/usr/include/c++/11/string:38[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/serial_port.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/rtk_driver.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/src/rtk_driver.cpp:1[m[K:
+[01m[K/usr/include/c++/11/bits/unique_ptr.h:659:9:[m[K [01;36m[Knote: [m[Kto match this ‘[01m[K([m[K’
+  659 |         [01;36m[K__glibcxx_assert[m[K(get() != pointer());
+      |         [01;36m[K^~~~~~~~~~~~~~~~[m[K
+In file included from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/rtcm3.h:6[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/Interface_rtk/th_rtk_interface.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/rtk_driver.h:5[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/src/rtk_driver.cpp:1[m[K:
+[01m[K/usr/include/c++/11/bits/atomic_base.h:[m[K In member function ‘[01m[Kvoid std::atomic_flag::clear(std::memory_order)[m[K’:
+[01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/BaseSDC.h:15:14:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before ‘[01m[Kunsigned[m[K’
+   15 | #define bool [01;31m[Kunsigned[m[K char
+      |              [01;31m[K^~~~~~~~[m[K
+[01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/BaseSDC.h:15:14:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K)[m[K’ before ‘[01m[Kunsigned[m[K’
+In file included from [01m[K/usr/include/c++/11/string:38[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/serial_port.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/rtk_driver.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/src/rtk_driver.cpp:1[m[K:
+[01m[K/usr/include/c++/11/bits/atomic_base.h:273:7:[m[K [01;36m[Knote: [m[Kto match this ‘[01m[K([m[K’
+  273 |       [01;36m[K__glibcxx_assert[m[K(__b != memory_order_consume);
+      |       [01;36m[K^~~~~~~~~~~~~~~~[m[K
+In file included from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/rtcm3.h:6[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/Interface_rtk/th_rtk_interface.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/rtk_driver.h:5[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/src/rtk_driver.cpp:1[m[K:
+[01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/BaseSDC.h:15:14:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before ‘[01m[Kunsigned[m[K’
+   15 | #define bool [01;31m[Kunsigned[m[K char
+      |              [01;31m[K^~~~~~~~[m[K
+[01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/BaseSDC.h:15:14:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K)[m[K’ before ‘[01m[Kunsigned[m[K’
+In file included from [01m[K/usr/include/c++/11/string:38[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/serial_port.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/rtk_driver.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/src/rtk_driver.cpp:1[m[K:
+[01m[K/usr/include/c++/11/bits/atomic_base.h:274:7:[m[K [01;36m[Knote: [m[Kto match this ‘[01m[K([m[K’
+  274 |       [01;36m[K__glibcxx_assert[m[K(__b != memory_order_acquire);
+      |       [01;36m[K^~~~~~~~~~~~~~~~[m[K
+In file included from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/rtcm3.h:6[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/Interface_rtk/th_rtk_interface.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/rtk_driver.h:5[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/src/rtk_driver.cpp:1[m[K:
+[01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/BaseSDC.h:15:14:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before ‘[01m[Kunsigned[m[K’
+   15 | #define bool [01;31m[Kunsigned[m[K char
+      |              [01;31m[K^~~~~~~~[m[K
+[01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/BaseSDC.h:15:14:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K)[m[K’ before ‘[01m[Kunsigned[m[K’
+In file included from [01m[K/usr/include/c++/11/string:38[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/serial_port.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/rtk_driver.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/src/rtk_driver.cpp:1[m[K:
+[01m[K/usr/include/c++/11/bits/atomic_base.h:275:7:[m[K [01;36m[Knote: [m[Kto match this ‘[01m[K([m[K’
+  275 |       [01;36m[K__glibcxx_assert[m[K(__b != memory_order_acq_rel);
+      |       [01;36m[K^~~~~~~~~~~~~~~~[m[K
+In file included from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/rtcm3.h:6[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/Interface_rtk/th_rtk_interface.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/rtk_driver.h:5[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/src/rtk_driver.cpp:1[m[K:
+[01m[K/usr/include/c++/11/bits/atomic_base.h:[m[K In member function ‘[01m[Kvoid std::atomic_flag::clear(std::memory_order) volatile[m[K’:
+[01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/BaseSDC.h:15:14:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before ‘[01m[Kunsigned[m[K’
+   15 | #define bool [01;31m[Kunsigned[m[K char
+      |              [01;31m[K^~~~~~~~[m[K
+[01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/BaseSDC.h:15:14:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K)[m[K’ before ‘[01m[Kunsigned[m[K’
+In file included from [01m[K/usr/include/c++/11/string:38[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/serial_port.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/rtk_driver.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/src/rtk_driver.cpp:1[m[K:
+[01m[K/usr/include/c++/11/bits/atomic_base.h:285:7:[m[K [01;36m[Knote: [m[Kto match this ‘[01m[K([m[K’
+  285 |       [01;36m[K__glibcxx_assert[m[K(__b != memory_order_consume);
+      |       [01;36m[K^~~~~~~~~~~~~~~~[m[K
+In file included from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/rtcm3.h:6[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/Interface_rtk/th_rtk_interface.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/rtk_driver.h:5[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/src/rtk_driver.cpp:1[m[K:
+[01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/BaseSDC.h:15:14:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before ‘[01m[Kunsigned[m[K’
+   15 | #define bool [01;31m[Kunsigned[m[K char
+      |              [01;31m[K^~~~~~~~[m[K
+[01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/BaseSDC.h:15:14:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K)[m[K’ before ‘[01m[Kunsigned[m[K’
+In file included from [01m[K/usr/include/c++/11/string:38[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/serial_port.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/rtk_driver.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/src/rtk_driver.cpp:1[m[K:
+[01m[K/usr/include/c++/11/bits/atomic_base.h:286:7:[m[K [01;36m[Knote: [m[Kto match this ‘[01m[K([m[K’
+  286 |       [01;36m[K__glibcxx_assert[m[K(__b != memory_order_acquire);
+      |       [01;36m[K^~~~~~~~~~~~~~~~[m[K
+In file included from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/rtcm3.h:6[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/Interface_rtk/th_rtk_interface.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/rtk_driver.h:5[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/src/rtk_driver.cpp:1[m[K:
+[01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/BaseSDC.h:15:14:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before ‘[01m[Kunsigned[m[K’
+   15 | #define bool [01;31m[Kunsigned[m[K char
+      |              [01;31m[K^~~~~~~~[m[K
+[01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/BaseSDC.h:15:14:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K)[m[K’ before ‘[01m[Kunsigned[m[K’
+In file included from [01m[K/usr/include/c++/11/string:38[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/serial_port.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/rtk_driver.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/src/rtk_driver.cpp:1[m[K:
+[01m[K/usr/include/c++/11/bits/atomic_base.h:287:7:[m[K [01;36m[Knote: [m[Kto match this ‘[01m[K([m[K’
+  287 |       [01;36m[K__glibcxx_assert[m[K(__b != memory_order_acq_rel);
+      |       [01;36m[K^~~~~~~~~~~~~~~~[m[K
+In file included from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/rtcm3.h:6[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/Interface_rtk/th_rtk_interface.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/rtk_driver.h:5[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/src/rtk_driver.cpp:1[m[K:
+[01m[K/usr/include/c++/11/bits/atomic_base.h:[m[K In member function ‘[01m[Kvoid std::__atomic_base<_IntTp>::store(std::__atomic_base<_IntTp>::__int_type, std::memory_order)[m[K’:
+[01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/BaseSDC.h:15:14:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before ‘[01m[Kunsigned[m[K’
+   15 | #define bool [01;31m[Kunsigned[m[K char
+      |              [01;31m[K^~~~~~~~[m[K
+[01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/BaseSDC.h:15:14:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K)[m[K’ before ‘[01m[Kunsigned[m[K’
+In file included from [01m[K/usr/include/c++/11/string:38[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/serial_port.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/rtk_driver.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/src/rtk_driver.cpp:1[m[K:
+[01m[K/usr/include/c++/11/bits/atomic_base.h:460:9:[m[K [01;36m[Knote: [m[Kto match this ‘[01m[K([m[K’
+  460 |         [01;36m[K__glibcxx_assert[m[K(__b != memory_order_acquire);
+      |         [01;36m[K^~~~~~~~~~~~~~~~[m[K
+In file included from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/rtcm3.h:6[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/Interface_rtk/th_rtk_interface.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/rtk_driver.h:5[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/src/rtk_driver.cpp:1[m[K:
+[01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/BaseSDC.h:15:14:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before ‘[01m[Kunsigned[m[K’
+   15 | #define bool [01;31m[Kunsigned[m[K char
+      |              [01;31m[K^~~~~~~~[m[K
+[01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/BaseSDC.h:15:14:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K)[m[K’ before ‘[01m[Kunsigned[m[K’
+In file included from [01m[K/usr/include/c++/11/string:38[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/serial_port.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/rtk_driver.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/src/rtk_driver.cpp:1[m[K:
+[01m[K/usr/include/c++/11/bits/atomic_base.h:461:9:[m[K [01;36m[Knote: [m[Kto match this ‘[01m[K([m[K’
+  461 |         [01;36m[K__glibcxx_assert[m[K(__b != memory_order_acq_rel);
+      |         [01;36m[K^~~~~~~~~~~~~~~~[m[K
+In file included from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/rtcm3.h:6[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/Interface_rtk/th_rtk_interface.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/rtk_driver.h:5[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/src/rtk_driver.cpp:1[m[K:
+[01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/BaseSDC.h:15:14:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before ‘[01m[Kunsigned[m[K’
+   15 | #define bool [01;31m[Kunsigned[m[K char
+      |              [01;31m[K^~~~~~~~[m[K
+[01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/BaseSDC.h:15:14:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K)[m[K’ before ‘[01m[Kunsigned[m[K’
+In file included from [01m[K/usr/include/c++/11/string:38[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/serial_port.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/rtk_driver.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/src/rtk_driver.cpp:1[m[K:
+[01m[K/usr/include/c++/11/bits/atomic_base.h:462:9:[m[K [01;36m[Knote: [m[Kto match this ‘[01m[K([m[K’
+  462 |         [01;36m[K__glibcxx_assert[m[K(__b != memory_order_consume);
+      |         [01;36m[K^~~~~~~~~~~~~~~~[m[K
+In file included from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/rtcm3.h:6[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/Interface_rtk/th_rtk_interface.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/rtk_driver.h:5[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/src/rtk_driver.cpp:1[m[K:
+[01m[K/usr/include/c++/11/bits/atomic_base.h:[m[K In member function ‘[01m[Kvoid std::__atomic_base<_IntTp>::store(std::__atomic_base<_IntTp>::__int_type, std::memory_order) volatile[m[K’:
+[01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/BaseSDC.h:15:14:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before ‘[01m[Kunsigned[m[K’
+   15 | #define bool [01;31m[Kunsigned[m[K char
+      |              [01;31m[K^~~~~~~~[m[K
+[01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/BaseSDC.h:15:14:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K)[m[K’ before ‘[01m[Kunsigned[m[K’
+In file included from [01m[K/usr/include/c++/11/string:38[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/serial_port.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/rtk_driver.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/src/rtk_driver.cpp:1[m[K:
+[01m[K/usr/include/c++/11/bits/atomic_base.h:473:9:[m[K [01;36m[Knote: [m[Kto match this ‘[01m[K([m[K’
+  473 |         [01;36m[K__glibcxx_assert[m[K(__b != memory_order_acquire);
+      |         [01;36m[K^~~~~~~~~~~~~~~~[m[K
+In file included from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/rtcm3.h:6[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/Interface_rtk/th_rtk_interface.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/rtk_driver.h:5[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/src/rtk_driver.cpp:1[m[K:
+[01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/BaseSDC.h:15:14:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before ‘[01m[Kunsigned[m[K’
+   15 | #define bool [01;31m[Kunsigned[m[K char
+      |              [01;31m[K^~~~~~~~[m[K
+[01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/BaseSDC.h:15:14:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K)[m[K’ before ‘[01m[Kunsigned[m[K’
+In file included from [01m[K/usr/include/c++/11/string:38[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/serial_port.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/rtk_driver.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/src/rtk_driver.cpp:1[m[K:
+[01m[K/usr/include/c++/11/bits/atomic_base.h:474:9:[m[K [01;36m[Knote: [m[Kto match this ‘[01m[K([m[K’
+  474 |         [01;36m[K__glibcxx_assert[m[K(__b != memory_order_acq_rel);
+      |         [01;36m[K^~~~~~~~~~~~~~~~[m[K
+In file included from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/rtcm3.h:6[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/Interface_rtk/th_rtk_interface.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/rtk_driver.h:5[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/src/rtk_driver.cpp:1[m[K:
+[01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/BaseSDC.h:15:14:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before ‘[01m[Kunsigned[m[K’
+   15 | #define bool [01;31m[Kunsigned[m[K char
+      |              [01;31m[K^~~~~~~~[m[K
+[01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/BaseSDC.h:15:14:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K)[m[K’ before ‘[01m[Kunsigned[m[K’
+In file included from [01m[K/usr/include/c++/11/string:38[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/serial_port.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/rtk_driver.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/src/rtk_driver.cpp:1[m[K:
+[01m[K/usr/include/c++/11/bits/atomic_base.h:475:9:[m[K [01;36m[Knote: [m[Kto match this ‘[01m[K([m[K’
+  475 |         [01;36m[K__glibcxx_assert[m[K(__b != memory_order_consume);
+      |         [01;36m[K^~~~~~~~~~~~~~~~[m[K
+In file included from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/rtcm3.h:6[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/Interface_rtk/th_rtk_interface.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/rtk_driver.h:5[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/src/rtk_driver.cpp:1[m[K:
+[01m[K/usr/include/c++/11/bits/atomic_base.h:[m[K In member function ‘[01m[Kstd::__atomic_base<_IntTp>::__int_type std::__atomic_base<_IntTp>::load(std::memory_order) const[m[K’:
+[01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/BaseSDC.h:15:14:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before ‘[01m[Kunsigned[m[K’
+   15 | #define bool [01;31m[Kunsigned[m[K char
+      |              [01;31m[K^~~~~~~~[m[K
+[01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/BaseSDC.h:15:14:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K)[m[K’ before ‘[01m[Kunsigned[m[K’
+In file included from [01m[K/usr/include/c++/11/string:38[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/serial_port.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/rtk_driver.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/src/rtk_driver.cpp:1[m[K:
+[01m[K/usr/include/c++/11/bits/atomic_base.h:485:9:[m[K [01;36m[Knote: [m[Kto match this ‘[01m[K([m[K’
+  485 |         [01;36m[K__glibcxx_assert[m[K(__b != memory_order_release);
+      |         [01;36m[K^~~~~~~~~~~~~~~~[m[K
+In file included from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/rtcm3.h:6[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/Interface_rtk/th_rtk_interface.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/rtk_driver.h:5[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/src/rtk_driver.cpp:1[m[K:
+[01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/BaseSDC.h:15:14:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before ‘[01m[Kunsigned[m[K’
+   15 | #define bool [01;31m[Kunsigned[m[K char
+      |              [01;31m[K^~~~~~~~[m[K
+[01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/BaseSDC.h:15:14:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K)[m[K’ before ‘[01m[Kunsigned[m[K’
+In file included from [01m[K/usr/include/c++/11/string:38[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/serial_port.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/rtk_driver.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/src/rtk_driver.cpp:1[m[K:
+[01m[K/usr/include/c++/11/bits/atomic_base.h:486:9:[m[K [01;36m[Knote: [m[Kto match this ‘[01m[K([m[K’
+  486 |         [01;36m[K__glibcxx_assert[m[K(__b != memory_order_acq_rel);
+      |         [01;36m[K^~~~~~~~~~~~~~~~[m[K
+In file included from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/rtcm3.h:6[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/Interface_rtk/th_rtk_interface.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/rtk_driver.h:5[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/src/rtk_driver.cpp:1[m[K:
+[01m[K/usr/include/c++/11/bits/atomic_base.h:[m[K In member function ‘[01m[Kstd::__atomic_base<_IntTp>::__int_type std::__atomic_base<_IntTp>::load(std::memory_order) const volatile[m[K’:
+[01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/BaseSDC.h:15:14:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before ‘[01m[Kunsigned[m[K’
+   15 | #define bool [01;31m[Kunsigned[m[K char
+      |              [01;31m[K^~~~~~~~[m[K
+[01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/BaseSDC.h:15:14:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K)[m[K’ before ‘[01m[Kunsigned[m[K’
+In file included from [01m[K/usr/include/c++/11/string:38[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/serial_port.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/rtk_driver.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/src/rtk_driver.cpp:1[m[K:
+[01m[K/usr/include/c++/11/bits/atomic_base.h:496:9:[m[K [01;36m[Knote: [m[Kto match this ‘[01m[K([m[K’
+  496 |         [01;36m[K__glibcxx_assert[m[K(__b != memory_order_release);
+      |         [01;36m[K^~~~~~~~~~~~~~~~[m[K
+In file included from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/rtcm3.h:6[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/Interface_rtk/th_rtk_interface.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/rtk_driver.h:5[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/src/rtk_driver.cpp:1[m[K:
+[01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/BaseSDC.h:15:14:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before ‘[01m[Kunsigned[m[K’
+   15 | #define bool [01;31m[Kunsigned[m[K char
+      |              [01;31m[K^~~~~~~~[m[K
+[01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/BaseSDC.h:15:14:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K)[m[K’ before ‘[01m[Kunsigned[m[K’
+In file included from [01m[K/usr/include/c++/11/string:38[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/serial_port.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/rtk_driver.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/src/rtk_driver.cpp:1[m[K:
+[01m[K/usr/include/c++/11/bits/atomic_base.h:497:9:[m[K [01;36m[Knote: [m[Kto match this ‘[01m[K([m[K’
+  497 |         [01;36m[K__glibcxx_assert[m[K(__b != memory_order_acq_rel);
+      |         [01;36m[K^~~~~~~~~~~~~~~~[m[K
+In file included from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/rtcm3.h:6[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/Interface_rtk/th_rtk_interface.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/rtk_driver.h:5[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/src/rtk_driver.cpp:1[m[K:
+[01m[K/usr/include/c++/11/bits/atomic_base.h:[m[K In member function ‘[01m[Kunsigned char std::__atomic_base<_IntTp>::compare_exchange_weak(std::__atomic_base<_IntTp>::__int_type&, std::__atomic_base<_IntTp>::__int_type, std::memory_order, std::memory_order)[m[K’:
+[01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/BaseSDC.h:15:14:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before ‘[01m[Kunsigned[m[K’
+   15 | #define bool [01;31m[Kunsigned[m[K char
+      |              [01;31m[K^~~~~~~~[m[K
+[01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/BaseSDC.h:15:14:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K)[m[K’ before ‘[01m[Kunsigned[m[K’
+In file included from [01m[K/usr/include/c++/11/string:38[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/serial_port.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/rtk_driver.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/src/rtk_driver.cpp:1[m[K:
+[01m[K/usr/include/c++/11/bits/atomic_base.h:521:9:[m[K [01;36m[Knote: [m[Kto match this ‘[01m[K([m[K’
+  521 |         [01;36m[K__glibcxx_assert[m[K(__is_valid_cmpexch_failure_order(__m2));
+      |         [01;36m[K^~~~~~~~~~~~~~~~[m[K
+In file included from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/rtcm3.h:6[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/Interface_rtk/th_rtk_interface.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/rtk_driver.h:5[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/src/rtk_driver.cpp:1[m[K:
+[01m[K/usr/include/c++/11/bits/atomic_base.h:[m[K In member function ‘[01m[Kunsigned char std::__atomic_base<_IntTp>::compare_exchange_weak(std::__atomic_base<_IntTp>::__int_type&, std::__atomic_base<_IntTp>::__int_type, std::memory_order, std::memory_order) volatile[m[K’:
+[01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/BaseSDC.h:15:14:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before ‘[01m[Kunsigned[m[K’
+   15 | #define bool [01;31m[Kunsigned[m[K char
+      |              [01;31m[K^~~~~~~~[m[K
+[01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/BaseSDC.h:15:14:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K)[m[K’ before ‘[01m[Kunsigned[m[K’
+In file included from [01m[K/usr/include/c++/11/string:38[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/serial_port.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/rtk_driver.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/src/rtk_driver.cpp:1[m[K:
+[01m[K/usr/include/c++/11/bits/atomic_base.h:532:9:[m[K [01;36m[Knote: [m[Kto match this ‘[01m[K([m[K’
+  532 |         [01;36m[K__glibcxx_assert[m[K(__is_valid_cmpexch_failure_order(__m2));
+      |         [01;36m[K^~~~~~~~~~~~~~~~[m[K
+In file included from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/rtcm3.h:6[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/Interface_rtk/th_rtk_interface.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/rtk_driver.h:5[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/src/rtk_driver.cpp:1[m[K:
+[01m[K/usr/include/c++/11/bits/atomic_base.h:[m[K In member function ‘[01m[Kunsigned char std::__atomic_base<_IntTp>::compare_exchange_strong(std::__atomic_base<_IntTp>::__int_type&, std::__atomic_base<_IntTp>::__int_type, std::memory_order, std::memory_order)[m[K’:
+[01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/BaseSDC.h:15:14:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before ‘[01m[Kunsigned[m[K’
+   15 | #define bool [01;31m[Kunsigned[m[K char
+      |              [01;31m[K^~~~~~~~[m[K
+[01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/BaseSDC.h:15:14:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K)[m[K’ before ‘[01m[Kunsigned[m[K’
+In file included from [01m[K/usr/include/c++/11/string:38[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/serial_port.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/rtk_driver.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/src/rtk_driver.cpp:1[m[K:
+[01m[K/usr/include/c++/11/bits/atomic_base.h:558:9:[m[K [01;36m[Knote: [m[Kto match this ‘[01m[K([m[K’
+  558 |         [01;36m[K__glibcxx_assert[m[K(__is_valid_cmpexch_failure_order(__m2));
+      |         [01;36m[K^~~~~~~~~~~~~~~~[m[K
+In file included from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/rtcm3.h:6[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/Interface_rtk/th_rtk_interface.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/rtk_driver.h:5[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/src/rtk_driver.cpp:1[m[K:
+[01m[K/usr/include/c++/11/bits/atomic_base.h:[m[K In member function ‘[01m[Kunsigned char std::__atomic_base<_IntTp>::compare_exchange_strong(std::__atomic_base<_IntTp>::__int_type&, std::__atomic_base<_IntTp>::__int_type, std::memory_order, std::memory_order) volatile[m[K’:
+[01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/BaseSDC.h:15:14:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before ‘[01m[Kunsigned[m[K’
+   15 | #define bool [01;31m[Kunsigned[m[K char
+      |              [01;31m[K^~~~~~~~[m[K
+[01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/BaseSDC.h:15:14:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K)[m[K’ before ‘[01m[Kunsigned[m[K’
+In file included from [01m[K/usr/include/c++/11/string:38[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/serial_port.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/rtk_driver.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/src/rtk_driver.cpp:1[m[K:
+[01m[K/usr/include/c++/11/bits/atomic_base.h:569:9:[m[K [01;36m[Knote: [m[Kto match this ‘[01m[K([m[K’
+  569 |         [01;36m[K__glibcxx_assert[m[K(__is_valid_cmpexch_failure_order(__m2));
+      |         [01;36m[K^~~~~~~~~~~~~~~~[m[K
+In file included from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/rtcm3.h:6[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/Interface_rtk/th_rtk_interface.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/rtk_driver.h:5[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/src/rtk_driver.cpp:1[m[K:
+[01m[K/usr/include/c++/11/bits/atomic_base.h:[m[K In member function ‘[01m[Kvoid std::__atomic_base<_PTp*>::store(std::__atomic_base<_PTp*>::__pointer_type, std::memory_order)[m[K’:
+[01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/BaseSDC.h:15:14:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before ‘[01m[Kunsigned[m[K’
+   15 | #define bool [01;31m[Kunsigned[m[K char
+      |              [01;31m[K^~~~~~~~[m[K
+[01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/BaseSDC.h:15:14:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K)[m[K’ before ‘[01m[Kunsigned[m[K’
+In file included from [01m[K/usr/include/c++/11/string:38[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/serial_port.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/rtk_driver.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/src/rtk_driver.cpp:1[m[K:
+[01m[K/usr/include/c++/11/bits/atomic_base.h:792:9:[m[K [01;36m[Knote: [m[Kto match this ‘[01m[K([m[K’
+  792 |         [01;36m[K__glibcxx_assert[m[K(__b != memory_order_acquire);
+      |         [01;36m[K^~~~~~~~~~~~~~~~[m[K
+In file included from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/rtcm3.h:6[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/Interface_rtk/th_rtk_interface.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/rtk_driver.h:5[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/src/rtk_driver.cpp:1[m[K:
+[01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/BaseSDC.h:15:14:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before ‘[01m[Kunsigned[m[K’
+   15 | #define bool [01;31m[Kunsigned[m[K char
+      |              [01;31m[K^~~~~~~~[m[K
+[01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/BaseSDC.h:15:14:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K)[m[K’ before ‘[01m[Kunsigned[m[K’
+In file included from [01m[K/usr/include/c++/11/string:38[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/serial_port.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/rtk_driver.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/src/rtk_driver.cpp:1[m[K:
+[01m[K/usr/include/c++/11/bits/atomic_base.h:793:9:[m[K [01;36m[Knote: [m[Kto match this ‘[01m[K([m[K’
+  793 |         [01;36m[K__glibcxx_assert[m[K(__b != memory_order_acq_rel);
+      |         [01;36m[K^~~~~~~~~~~~~~~~[m[K
+In file included from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/rtcm3.h:6[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/Interface_rtk/th_rtk_interface.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/rtk_driver.h:5[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/src/rtk_driver.cpp:1[m[K:
+[01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/BaseSDC.h:15:14:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before ‘[01m[Kunsigned[m[K’
+   15 | #define bool [01;31m[Kunsigned[m[K char
+      |              [01;31m[K^~~~~~~~[m[K
+[01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/BaseSDC.h:15:14:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K)[m[K’ before ‘[01m[Kunsigned[m[K’
+In file included from [01m[K/usr/include/c++/11/string:38[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/serial_port.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/rtk_driver.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/src/rtk_driver.cpp:1[m[K:
+[01m[K/usr/include/c++/11/bits/atomic_base.h:794:9:[m[K [01;36m[Knote: [m[Kto match this ‘[01m[K([m[K’
+  794 |         [01;36m[K__glibcxx_assert[m[K(__b != memory_order_consume);
+      |         [01;36m[K^~~~~~~~~~~~~~~~[m[K
+In file included from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/rtcm3.h:6[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/Interface_rtk/th_rtk_interface.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/rtk_driver.h:5[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/src/rtk_driver.cpp:1[m[K:
+[01m[K/usr/include/c++/11/bits/atomic_base.h:[m[K In member function ‘[01m[Kvoid std::__atomic_base<_PTp*>::store(std::__atomic_base<_PTp*>::__pointer_type, std::memory_order) volatile[m[K’:
+[01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/BaseSDC.h:15:14:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before ‘[01m[Kunsigned[m[K’
+   15 | #define bool [01;31m[Kunsigned[m[K char
+      |              [01;31m[K^~~~~~~~[m[K
+[01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/BaseSDC.h:15:14:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K)[m[K’ before ‘[01m[Kunsigned[m[K’
+In file included from [01m[K/usr/include/c++/11/string:38[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/serial_port.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/rtk_driver.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/src/rtk_driver.cpp:1[m[K:
+[01m[K/usr/include/c++/11/bits/atomic_base.h:805:9:[m[K [01;36m[Knote: [m[Kto match this ‘[01m[K([m[K’
+  805 |         [01;36m[K__glibcxx_assert[m[K(__b != memory_order_acquire);
+      |         [01;36m[K^~~~~~~~~~~~~~~~[m[K
+In file included from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/rtcm3.h:6[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/Interface_rtk/th_rtk_interface.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/rtk_driver.h:5[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/src/rtk_driver.cpp:1[m[K:
+[01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/BaseSDC.h:15:14:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before ‘[01m[Kunsigned[m[K’
+   15 | #define bool [01;31m[Kunsigned[m[K char
+      |              [01;31m[K^~~~~~~~[m[K
+[01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/BaseSDC.h:15:14:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K)[m[K’ before ‘[01m[Kunsigned[m[K’
+In file included from [01m[K/usr/include/c++/11/string:38[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/serial_port.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/rtk_driver.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/src/rtk_driver.cpp:1[m[K:
+[01m[K/usr/include/c++/11/bits/atomic_base.h:806:9:[m[K [01;36m[Knote: [m[Kto match this ‘[01m[K([m[K’
+  806 |         [01;36m[K__glibcxx_assert[m[K(__b != memory_order_acq_rel);
+      |         [01;36m[K^~~~~~~~~~~~~~~~[m[K
+In file included from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/rtcm3.h:6[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/Interface_rtk/th_rtk_interface.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/rtk_driver.h:5[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/src/rtk_driver.cpp:1[m[K:
+[01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/BaseSDC.h:15:14:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before ‘[01m[Kunsigned[m[K’
+   15 | #define bool [01;31m[Kunsigned[m[K char
+      |              [01;31m[K^~~~~~~~[m[K
+[01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/BaseSDC.h:15:14:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K)[m[K’ before ‘[01m[Kunsigned[m[K’
+In file included from [01m[K/usr/include/c++/11/string:38[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/serial_port.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/rtk_driver.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/src/rtk_driver.cpp:1[m[K:
+[01m[K/usr/include/c++/11/bits/atomic_base.h:807:9:[m[K [01;36m[Knote: [m[Kto match this ‘[01m[K([m[K’
+  807 |         [01;36m[K__glibcxx_assert[m[K(__b != memory_order_consume);
+      |         [01;36m[K^~~~~~~~~~~~~~~~[m[K
+In file included from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/rtcm3.h:6[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/Interface_rtk/th_rtk_interface.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/rtk_driver.h:5[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/src/rtk_driver.cpp:1[m[K:
+[01m[K/usr/include/c++/11/bits/atomic_base.h:[m[K In member function ‘[01m[K_PTp* std::__atomic_base<_PTp*>::load(std::memory_order) const[m[K’:
+[01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/BaseSDC.h:15:14:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before ‘[01m[Kunsigned[m[K’
+   15 | #define bool [01;31m[Kunsigned[m[K char
+      |              [01;31m[K^~~~~~~~[m[K
+[01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/BaseSDC.h:15:14:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K)[m[K’ before ‘[01m[Kunsigned[m[K’
+In file included from [01m[K/usr/include/c++/11/string:38[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/serial_port.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/rtk_driver.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/src/rtk_driver.cpp:1[m[K:
+[01m[K/usr/include/c++/11/bits/atomic_base.h:817:9:[m[K [01;36m[Knote: [m[Kto match this ‘[01m[K([m[K’
+  817 |         [01;36m[K__glibcxx_assert[m[K(__b != memory_order_release);
+      |         [01;36m[K^~~~~~~~~~~~~~~~[m[K
+In file included from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/rtcm3.h:6[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/Interface_rtk/th_rtk_interface.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/rtk_driver.h:5[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/src/rtk_driver.cpp:1[m[K:
+[01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/BaseSDC.h:15:14:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before ‘[01m[Kunsigned[m[K’
+   15 | #define bool [01;31m[Kunsigned[m[K char
+      |              [01;31m[K^~~~~~~~[m[K
+[01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/BaseSDC.h:15:14:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K)[m[K’ before ‘[01m[Kunsigned[m[K’
+In file included from [01m[K/usr/include/c++/11/string:38[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/serial_port.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/rtk_driver.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/src/rtk_driver.cpp:1[m[K:
+[01m[K/usr/include/c++/11/bits/atomic_base.h:818:9:[m[K [01;36m[Knote: [m[Kto match this ‘[01m[K([m[K’
+  818 |         [01;36m[K__glibcxx_assert[m[K(__b != memory_order_acq_rel);
+      |         [01;36m[K^~~~~~~~~~~~~~~~[m[K
+In file included from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/rtcm3.h:6[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/Interface_rtk/th_rtk_interface.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/rtk_driver.h:5[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/src/rtk_driver.cpp:1[m[K:
+[01m[K/usr/include/c++/11/bits/atomic_base.h:[m[K In member function ‘[01m[K_PTp* std::__atomic_base<_PTp*>::load(std::memory_order) const volatile[m[K’:
+[01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/BaseSDC.h:15:14:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before ‘[01m[Kunsigned[m[K’
+   15 | #define bool [01;31m[Kunsigned[m[K char
+      |              [01;31m[K^~~~~~~~[m[K
+[01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/BaseSDC.h:15:14:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K)[m[K’ before ‘[01m[Kunsigned[m[K’
+In file included from [01m[K/usr/include/c++/11/string:38[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/serial_port.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/rtk_driver.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/src/rtk_driver.cpp:1[m[K:
+[01m[K/usr/include/c++/11/bits/atomic_base.h:828:9:[m[K [01;36m[Knote: [m[Kto match this ‘[01m[K([m[K’
+  828 |         [01;36m[K__glibcxx_assert[m[K(__b != memory_order_release);
+      |         [01;36m[K^~~~~~~~~~~~~~~~[m[K
+In file included from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/rtcm3.h:6[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/Interface_rtk/th_rtk_interface.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/rtk_driver.h:5[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/src/rtk_driver.cpp:1[m[K:
+[01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/BaseSDC.h:15:14:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before ‘[01m[Kunsigned[m[K’
+   15 | #define bool [01;31m[Kunsigned[m[K char
+      |              [01;31m[K^~~~~~~~[m[K
+[01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/BaseSDC.h:15:14:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K)[m[K’ before ‘[01m[Kunsigned[m[K’
+In file included from [01m[K/usr/include/c++/11/string:38[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/serial_port.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/rtk_driver.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/src/rtk_driver.cpp:1[m[K:
+[01m[K/usr/include/c++/11/bits/atomic_base.h:829:9:[m[K [01;36m[Knote: [m[Kto match this ‘[01m[K([m[K’
+  829 |         [01;36m[K__glibcxx_assert[m[K(__b != memory_order_acq_rel);
+      |         [01;36m[K^~~~~~~~~~~~~~~~[m[K
+In file included from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/rtcm3.h:6[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/Interface_rtk/th_rtk_interface.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/rtk_driver.h:5[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/src/rtk_driver.cpp:1[m[K:
+[01m[K/usr/include/c++/11/bits/atomic_base.h:[m[K In member function ‘[01m[Kunsigned char std::__atomic_base<_PTp*>::compare_exchange_strong(_PTp*&, std::__atomic_base<_PTp*>::__pointer_type, std::memory_order, std::memory_order)[m[K’:
+[01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/BaseSDC.h:15:14:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before ‘[01m[Kunsigned[m[K’
+   15 | #define bool [01;31m[Kunsigned[m[K char
+      |              [01;31m[K^~~~~~~~[m[K
+[01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/BaseSDC.h:15:14:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K)[m[K’ before ‘[01m[Kunsigned[m[K’
+In file included from [01m[K/usr/include/c++/11/string:38[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/serial_port.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/rtk_driver.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/src/rtk_driver.cpp:1[m[K:
+[01m[K/usr/include/c++/11/bits/atomic_base.h:854:9:[m[K [01;36m[Knote: [m[Kto match this ‘[01m[K([m[K’
+  854 |         [01;36m[K__glibcxx_assert[m[K(__is_valid_cmpexch_failure_order(__m2));
+      |         [01;36m[K^~~~~~~~~~~~~~~~[m[K
+In file included from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/rtcm3.h:6[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/Interface_rtk/th_rtk_interface.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/rtk_driver.h:5[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/src/rtk_driver.cpp:1[m[K:
+[01m[K/usr/include/c++/11/bits/atomic_base.h:[m[K In member function ‘[01m[Kunsigned char std::__atomic_base<_PTp*>::compare_exchange_strong(_PTp*&, std::__atomic_base<_PTp*>::__pointer_type, std::memory_order, std::memory_order) volatile[m[K’:
+[01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/BaseSDC.h:15:14:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before ‘[01m[Kunsigned[m[K’
+   15 | #define bool [01;31m[Kunsigned[m[K char
+      |              [01;31m[K^~~~~~~~[m[K
+[01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/BaseSDC.h:15:14:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K)[m[K’ before ‘[01m[Kunsigned[m[K’
+In file included from [01m[K/usr/include/c++/11/string:38[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/serial_port.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/rtk_driver.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/src/rtk_driver.cpp:1[m[K:
+[01m[K/usr/include/c++/11/bits/atomic_base.h:865:9:[m[K [01;36m[Knote: [m[Kto match this ‘[01m[K([m[K’
+  865 |         [01;36m[K__glibcxx_assert[m[K(__is_valid_cmpexch_failure_order(__m2));
+      |         [01;36m[K^~~~~~~~~~~~~~~~[m[K
+In file included from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/rtcm3.h:6[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/Interface_rtk/th_rtk_interface.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/rtk_driver.h:5[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/src/rtk_driver.cpp:1[m[K:
+[01m[K/usr/include/c++/11/atomic:[m[K In member function ‘[01m[Kunsigned char std::atomic<_Tp>::compare_exchange_weak(_Tp&, _Tp, std::memory_order, std::memory_order)[m[K’:
+[01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/BaseSDC.h:15:14:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before ‘[01m[Kunsigned[m[K’
+   15 | #define bool [01;31m[Kunsigned[m[K char
+      |              [01;31m[K^~~~~~~~[m[K
+[01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/BaseSDC.h:15:14:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K)[m[K’ before ‘[01m[Kunsigned[m[K’
+In file included from [01m[K/usr/include/c++/11/string:38[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/serial_port.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/rtk_driver.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/src/rtk_driver.cpp:1[m[K:
+[01m[K/usr/include/c++/11/atomic:323:9:[m[K [01;36m[Knote: [m[Kto match this ‘[01m[K([m[K’
+  323 |         [01;36m[K__glibcxx_assert[m[K(__is_valid_cmpexch_failure_order(__f));
+      |         [01;36m[K^~~~~~~~~~~~~~~~[m[K
+In file included from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/rtcm3.h:6[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/Interface_rtk/th_rtk_interface.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/rtk_driver.h:5[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/src/rtk_driver.cpp:1[m[K:
+[01m[K/usr/include/c++/11/atomic:[m[K In member function ‘[01m[Kunsigned char std::atomic<_Tp>::compare_exchange_weak(_Tp&, _Tp, std::memory_order, std::memory_order) volatile[m[K’:
+[01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/BaseSDC.h:15:14:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before ‘[01m[Kunsigned[m[K’
+   15 | #define bool [01;31m[Kunsigned[m[K char
+      |              [01;31m[K^~~~~~~~[m[K
+[01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/BaseSDC.h:15:14:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K)[m[K’ before ‘[01m[Kunsigned[m[K’
+In file included from [01m[K/usr/include/c++/11/string:38[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/serial_port.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/rtk_driver.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/src/rtk_driver.cpp:1[m[K:
+[01m[K/usr/include/c++/11/atomic:335:9:[m[K [01;36m[Knote: [m[Kto match this ‘[01m[K([m[K’
+  335 |         [01;36m[K__glibcxx_assert[m[K(__is_valid_cmpexch_failure_order(__f));
+      |         [01;36m[K^~~~~~~~~~~~~~~~[m[K
+In file included from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/rtcm3.h:6[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/Interface_rtk/th_rtk_interface.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/rtk_driver.h:5[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/src/rtk_driver.cpp:1[m[K:
+[01m[K/usr/include/c++/11/atomic:[m[K In member function ‘[01m[Kunsigned char std::atomic<_Tp>::compare_exchange_strong(_Tp&, _Tp, std::memory_order, std::memory_order)[m[K’:
+[01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/BaseSDC.h:15:14:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before ‘[01m[Kunsigned[m[K’
+   15 | #define bool [01;31m[Kunsigned[m[K char
+      |              [01;31m[K^~~~~~~~[m[K
+[01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/BaseSDC.h:15:14:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K)[m[K’ before ‘[01m[Kunsigned[m[K’
+In file included from [01m[K/usr/include/c++/11/string:38[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/serial_port.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/rtk_driver.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/src/rtk_driver.cpp:1[m[K:
+[01m[K/usr/include/c++/11/atomic:359:9:[m[K [01;36m[Knote: [m[Kto match this ‘[01m[K([m[K’
+  359 |         [01;36m[K__glibcxx_assert[m[K(__is_valid_cmpexch_failure_order(__f));
+      |         [01;36m[K^~~~~~~~~~~~~~~~[m[K
+In file included from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/rtcm3.h:6[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/Interface_rtk/th_rtk_interface.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/rtk_driver.h:5[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/src/rtk_driver.cpp:1[m[K:
+[01m[K/usr/include/c++/11/atomic:[m[K In member function ‘[01m[Kunsigned char std::atomic<_Tp>::compare_exchange_strong(_Tp&, _Tp, std::memory_order, std::memory_order) volatile[m[K’:
+[01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/BaseSDC.h:15:14:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before ‘[01m[Kunsigned[m[K’
+   15 | #define bool [01;31m[Kunsigned[m[K char
+      |              [01;31m[K^~~~~~~~[m[K
+[01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/BaseSDC.h:15:14:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K)[m[K’ before ‘[01m[Kunsigned[m[K’
+In file included from [01m[K/usr/include/c++/11/string:38[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/serial_port.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/rtk_driver.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/src/rtk_driver.cpp:1[m[K:
+[01m[K/usr/include/c++/11/atomic:371:9:[m[K [01;36m[Knote: [m[Kto match this ‘[01m[K([m[K’
+  371 |         [01;36m[K__glibcxx_assert[m[K(__is_valid_cmpexch_failure_order(__f));
+      |         [01;36m[K^~~~~~~~~~~~~~~~[m[K
+In file included from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/rtk_driver.h:8[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/src/rtk_driver.cpp:1[m[K:
+[01m[K/usr/include/c++/11/atomic:[m[K At global scope:
+[01m[K/usr/include/c++/11/atomic:753:12:[m[K [01;31m[Kerror: [m[Kredefinition of ‘[01m[Kstruct std::atomic<unsigned char>[m[K’
+  753 |     struct [01;31m[Katomic<unsigned char>[m[K : __atomic_base<unsigned char>
+      |            [01;31m[K^~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/usr/include/c++/11/atomic:62:10:[m[K [01;36m[Knote: [m[Kprevious definition of ‘[01m[Kstruct std::atomic<unsigned char>[m[K’
+   62 |   struct [01;36m[Katomic<bool>[m[K
+      |          [01;36m[K^~~~~~~~~~~~[m[K
+In file included from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/rtcm3.h:6[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/Interface_rtk/th_rtk_interface.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/rtk_driver.h:5[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/src/rtk_driver.cpp:1[m[K:
+[01m[K/usr/include/c++/11/bits/std_mutex.h:[m[K In destructor ‘[01m[Kstd::__condvar::~__condvar()[m[K’:
+[01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/BaseSDC.h:15:14:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before ‘[01m[Kunsigned[m[K’
+   15 | #define bool [01;31m[Kunsigned[m[K char
+      |              [01;31m[K^~~~~~~~[m[K
+[01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/BaseSDC.h:15:14:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K)[m[K’ before ‘[01m[Kunsigned[m[K’
+In file included from [01m[K/usr/include/c++/11/string:38[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/serial_port.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/rtk_driver.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/src/rtk_driver.cpp:1[m[K:
+[01m[K/usr/include/c++/11/bits/std_mutex.h:142:7:[m[K [01;36m[Knote: [m[Kto match this ‘[01m[K([m[K’
+  142 |       [01;36m[K__glibcxx_assert[m[K(__e != EBUSY); // threads are still blocked
+      |       [01;36m[K^~~~~~~~~~~~~~~~[m[K
+In file included from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/rtcm3.h:6[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/Interface_rtk/th_rtk_interface.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/rtk_driver.h:5[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/src/rtk_driver.cpp:1[m[K:
+[01m[K/usr/include/c++/11/bits/std_mutex.h:[m[K In member function ‘[01m[Kvoid std::__condvar::wait(std::mutex&)[m[K’:
+[01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/BaseSDC.h:15:14:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before ‘[01m[Kunsigned[m[K’
+   15 | #define bool [01;31m[Kunsigned[m[K char
+      |              [01;31m[K^~~~~~~~[m[K
+[01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/BaseSDC.h:15:14:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K)[m[K’ before ‘[01m[Kunsigned[m[K’
+In file included from [01m[K/usr/include/c++/11/string:38[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/serial_port.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/rtk_driver.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/src/rtk_driver.cpp:1[m[K:
+[01m[K/usr/include/c++/11/bits/std_mutex.h:156:7:[m[K [01;36m[Knote: [m[Kto match this ‘[01m[K([m[K’
+  156 |       [01;36m[K__glibcxx_assert[m[K(__e == 0);
+      |       [01;36m[K^~~~~~~~~~~~~~~~[m[K
+In file included from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/rtcm3.h:6[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/Interface_rtk/th_rtk_interface.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/rtk_driver.h:5[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/src/rtk_driver.cpp:1[m[K:
+[01m[K/usr/include/c++/11/bits/std_mutex.h:[m[K In member function ‘[01m[Kvoid std::__condvar::notify_one()[m[K’:
+[01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/BaseSDC.h:15:14:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before ‘[01m[Kunsigned[m[K’
+   15 | #define bool [01;31m[Kunsigned[m[K char
+      |              [01;31m[K^~~~~~~~[m[K
+[01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/BaseSDC.h:15:14:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K)[m[K’ before ‘[01m[Kunsigned[m[K’
+In file included from [01m[K/usr/include/c++/11/string:38[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/serial_port.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/rtk_driver.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/src/rtk_driver.cpp:1[m[K:
+[01m[K/usr/include/c++/11/bits/std_mutex.h:178:7:[m[K [01;36m[Knote: [m[Kto match this ‘[01m[K([m[K’
+  178 |       [01;36m[K__glibcxx_assert[m[K(__e == 0);
+      |       [01;36m[K^~~~~~~~~~~~~~~~[m[K
+In file included from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/rtcm3.h:6[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/Interface_rtk/th_rtk_interface.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/rtk_driver.h:5[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/src/rtk_driver.cpp:1[m[K:
+[01m[K/usr/include/c++/11/bits/std_mutex.h:[m[K In member function ‘[01m[Kvoid std::__condvar::notify_all()[m[K’:
+[01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/BaseSDC.h:15:14:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before ‘[01m[Kunsigned[m[K’
+   15 | #define bool [01;31m[Kunsigned[m[K char
+      |              [01;31m[K^~~~~~~~[m[K
+[01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/BaseSDC.h:15:14:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K)[m[K’ before ‘[01m[Kunsigned[m[K’
+In file included from [01m[K/usr/include/c++/11/string:38[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/serial_port.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/rtk_driver.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/src/rtk_driver.cpp:1[m[K:
+[01m[K/usr/include/c++/11/bits/std_mutex.h:185:7:[m[K [01;36m[Knote: [m[Kto match this ‘[01m[K([m[K’
+  185 |       [01;36m[K__glibcxx_assert[m[K(__e == 0);
+      |       [01;36m[K^~~~~~~~~~~~~~~~[m[K
+In file included from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/rtcm3.h:6[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/Interface_rtk/th_rtk_interface.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/rtk_driver.h:5[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/src/rtk_driver.cpp:1[m[K:
+[01m[K/usr/include/c++/11/bits/uniform_int_dist.h:[m[K In constructor ‘[01m[Kstd::uniform_int_distribution<_IntType>::param_type::param_type(_IntType, _IntType)[m[K’:
+[01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/BaseSDC.h:15:14:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before ‘[01m[Kunsigned[m[K’
+   15 | #define bool [01;31m[Kunsigned[m[K char
+      |              [01;31m[K^~~~~~~~[m[K
+[01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/BaseSDC.h:15:14:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K)[m[K’ before ‘[01m[Kunsigned[m[K’
+In file included from [01m[K/usr/include/c++/11/string:38[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/serial_port.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/rtk_driver.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/src/rtk_driver.cpp:1[m[K:
+[01m[K/usr/include/c++/11/bits/uniform_int_dist.h:97:11:[m[K [01;36m[Knote: [m[Kto match this ‘[01m[K([m[K’
+   97 |           [01;36m[K__glibcxx_assert[m[K(_M_a <= _M_b);
+      |           [01;36m[K^~~~~~~~~~~~~~~~[m[K
+In file included from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/rtcm3.h:6[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/Interface_rtk/th_rtk_interface.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/rtk_driver.h:5[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/src/rtk_driver.cpp:1[m[K:
+[01m[K/usr/include/c++/11/bits/stl_algo.h:[m[K In function ‘[01m[K_BidirectionalIterator std::__partition(_BidirectionalIterator, _BidirectionalIterator, _Predicate, std::bidirectional_iterator_tag)[m[K’:
+[01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/BaseSDC.h:15:14:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before ‘[01m[Kunsigned[m[K’
+   15 | #define bool [01;31m[Kunsigned[m[K char
+      |              [01;31m[K^~~~~~~~[m[K
+In file included from [01m[K/usr/include/c++/11/algorithm:62[m[K,
+                 from [01m[K/opt/ros/humble/include/sensor_msgs/sensor_msgs/msg/detail/nav_sat_fix__struct.hpp:8[m[K,
+                 from [01m[K/opt/ros/humble/include/sensor_msgs/sensor_msgs/msg/nav_sat_fix.hpp:7[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/rtk_driver.h:10[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/src/rtk_driver.cpp:1[m[K:
+[01m[K/usr/include/c++/11/bits/stl_algo.h:1503:23:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K)[m[K’ before ‘[01m[Kunsigned[m[K’
+ 1503 |             else if [32m[K([m[K![01;31m[Kb[m[Kool(__pred(*__last)))
+      |                     [32m[K~[m[K [01;31m[K^[m[K
+      |                       [32m[K)[m[K
+In file included from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/rtcm3.h:6[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/Interface_rtk/th_rtk_interface.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/rtk_driver.h:5[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/src/rtk_driver.cpp:1[m[K:
+[01m[K/usr/include/c++/11/bits/stl_algo.h:[m[K In function ‘[01m[Kunsigned char std::binary_search(_FIter, _FIter, const _Tp&, _Compare)[m[K’:
+[01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/BaseSDC.h:15:14:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before ‘[01m[Kunsigned[m[K’
+   15 | #define bool [01;31m[Kunsigned[m[K char
+      |              [01;31m[K^~~~~~~~[m[K
+In file included from [01m[K/usr/include/c++/11/algorithm:62[m[K,
+                 from [01m[K/opt/ros/humble/include/sensor_msgs/sensor_msgs/msg/detail/nav_sat_fix__struct.hpp:8[m[K,
+                 from [01m[K/opt/ros/humble/include/sensor_msgs/sensor_msgs/msg/nav_sat_fix.hpp:7[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/rtk_driver.h:10[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/src/rtk_driver.cpp:1[m[K:
+[01m[K/usr/include/c++/11/bits/stl_algo.h:2291:32:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K;[m[K’ before ‘[01m[Kunsigned[m[K’
+ 2291 |       return __i != __last && ![01;31m[Kb[m[Kool(__comp(__val, *__i));
+      |                                [01;31m[K^[m[K
+      |                                [32m[K;[m[K
+In file included from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/rtcm3.h:6[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/Interface_rtk/th_rtk_interface.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/rtk_driver.h:5[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/src/rtk_driver.cpp:1[m[K:
+[01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/BaseSDC.h:15:14:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before ‘[01m[Kunsigned[m[K’
+   15 | #define bool [01;31m[Kunsigned[m[K char
+      |              [01;31m[K^~~~~~~~[m[K
+[01m[K/usr/include/c++/11/bits/stl_algo.h:[m[K In function ‘[01m[Kconstexpr const _Tp& std::clamp(const _Tp&, const _Tp&, const _Tp&)[m[K’:
+[01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/BaseSDC.h:15:14:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before ‘[01m[Kunsigned[m[K’
+   15 | #define bool [01;31m[Kunsigned[m[K char
+      |              [01;31m[K^~~~~~~~[m[K
+[01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/BaseSDC.h:15:14:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K)[m[K’ before ‘[01m[Kunsigned[m[K’
+In file included from [01m[K/usr/include/c++/11/string:38[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/serial_port.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/rtk_driver.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/src/rtk_driver.cpp:1[m[K:
+[01m[K/usr/include/c++/11/bits/stl_algo.h:3658:7:[m[K [01;36m[Knote: [m[Kto match this ‘[01m[K([m[K’
+ 3658 |       [01;36m[K__glibcxx_assert[m[K(!(__hi < __lo));
+      |       [01;36m[K^~~~~~~~~~~~~~~~[m[K
+In file included from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/rtcm3.h:6[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/Interface_rtk/th_rtk_interface.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/rtk_driver.h:5[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/src/rtk_driver.cpp:1[m[K:
+[01m[K/usr/include/c++/11/bits/stl_algo.h:[m[K In function ‘[01m[Kconstexpr const _Tp& std::clamp(const _Tp&, const _Tp&, const _Tp&, _Compare)[m[K’:
+[01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/BaseSDC.h:15:14:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before ‘[01m[Kunsigned[m[K’
+   15 | #define bool [01;31m[Kunsigned[m[K char
+      |              [01;31m[K^~~~~~~~[m[K
+[01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/BaseSDC.h:15:14:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K)[m[K’ before ‘[01m[Kunsigned[m[K’
+In file included from [01m[K/usr/include/c++/11/string:38[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/serial_port.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/rtk_driver.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/src/rtk_driver.cpp:1[m[K:
+[01m[K/usr/include/c++/11/bits/stl_algo.h:3676:7:[m[K [01;36m[Knote: [m[Kto match this ‘[01m[K([m[K’
+ 3676 |       [01;36m[K__glibcxx_assert[m[K(!__comp(__hi, __lo));
+      |       [01;36m[K^~~~~~~~~~~~~~~~[m[K
+In file included from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/rtcm3.h:6[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/Interface_rtk/th_rtk_interface.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/rtk_driver.h:5[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/src/rtk_driver.cpp:1[m[K:
+[01m[K/usr/include/c++/11/bits/node_handle.h:[m[K In member function ‘[01m[Kstd::_Node_handle_common<_Val, _NodeAlloc>::allocator_type std::_Node_handle_common<_Val, _NodeAlloc>::get_allocator() const[m[K’:
+[01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/BaseSDC.h:15:14:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before ‘[01m[Kunsigned[m[K’
+   15 | #define bool [01;31m[Kunsigned[m[K char
+      |              [01;31m[K^~~~~~~~[m[K
+[01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/BaseSDC.h:15:14:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K)[m[K’ before ‘[01m[Kunsigned[m[K’
+In file included from [01m[K/usr/include/c++/11/string:38[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/serial_port.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/rtk_driver.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/src/rtk_driver.cpp:1[m[K:
+[01m[K/usr/include/c++/11/bits/node_handle.h:74:9:[m[K [01;36m[Knote: [m[Kto match this ‘[01m[K([m[K’
+   74 |         [01;36m[K__glibcxx_assert[m[K(!this->empty());
+      |         [01;36m[K^~~~~~~~~~~~~~~~[m[K
+In file included from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/rtcm3.h:6[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/Interface_rtk/th_rtk_interface.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/rtk_driver.h:5[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/src/rtk_driver.cpp:1[m[K:
+[01m[K/usr/include/c++/11/bits/node_handle.h:[m[K In constructor ‘[01m[Kstd::_Node_handle_common<_Val, _NodeAlloc>::_Node_handle_common(typename std::_Node_handle_common<_Val, _NodeAlloc>::_AllocTraits::pointer, const _NodeAlloc&)[m[K’:
+[01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/BaseSDC.h:15:14:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before ‘[01m[Kunsigned[m[K’
+   15 | #define bool [01;31m[Kunsigned[m[K char
+      |              [01;31m[K^~~~~~~~[m[K
+[01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/BaseSDC.h:15:14:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K)[m[K’ before ‘[01m[Kunsigned[m[K’
+In file included from [01m[K/usr/include/c++/11/string:38[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/serial_port.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/rtk_driver.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/src/rtk_driver.cpp:1[m[K:
+[01m[K/usr/include/c++/11/bits/node_handle.h:126:9:[m[K [01;36m[Knote: [m[Kto match this ‘[01m[K([m[K’
+  126 |         [01;36m[K__glibcxx_assert[m[K(__ptr != nullptr);
+      |         [01;36m[K^~~~~~~~~~~~~~~~[m[K
+In file included from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/rtcm3.h:6[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/Interface_rtk/th_rtk_interface.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/rtk_driver.h:5[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/src/rtk_driver.cpp:1[m[K:
+[01m[K/usr/include/c++/11/bits/node_handle.h:[m[K In member function ‘[01m[Kvoid std::_Node_handle_common<_Val, _NodeAlloc>::_Optional_alloc::operator=(_NodeAlloc&&)[m[K’:
+[01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/BaseSDC.h:15:14:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before ‘[01m[Kunsigned[m[K’
+   15 | #define bool [01;31m[Kunsigned[m[K char
+      |              [01;31m[K^~~~~~~~[m[K
+[01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/BaseSDC.h:15:14:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K)[m[K’ before ‘[01m[Kunsigned[m[K’
+In file included from [01m[K/usr/include/c++/11/string:38[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/serial_port.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/rtk_driver.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/src/rtk_driver.cpp:1[m[K:
+[01m[K/usr/include/c++/11/bits/node_handle.h:197:13:[m[K [01;36m[Knote: [m[Kto match this ‘[01m[K([m[K’
+  197 |             [01;36m[K__glibcxx_assert[m[K(_M_alloc == __alloc);
+      |             [01;36m[K^~~~~~~~~~~~~~~~[m[K
+In file included from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/rtcm3.h:6[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/Interface_rtk/th_rtk_interface.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/rtk_driver.h:5[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/src/rtk_driver.cpp:1[m[K:
+[01m[K/usr/include/c++/11/bits/node_handle.h:[m[K In member function ‘[01m[Kvoid std::_Node_handle_common<_Val, _NodeAlloc>::_Optional_alloc::swap(std::_Node_handle_common<_Val, _NodeAlloc>::_Optional_alloc&)[m[K’:
+[01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/BaseSDC.h:15:14:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before ‘[01m[Kunsigned[m[K’
+   15 | #define bool [01;31m[Kunsigned[m[K char
+      |              [01;31m[K^~~~~~~~[m[K
+[01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/BaseSDC.h:15:14:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K)[m[K’ before ‘[01m[Kunsigned[m[K’
+In file included from [01m[K/usr/include/c++/11/string:38[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/serial_port.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/rtk_driver.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/src/rtk_driver.cpp:1[m[K:
+[01m[K/usr/include/c++/11/bits/node_handle.h:208:13:[m[K [01;36m[Knote: [m[Kto match this ‘[01m[K([m[K’
+  208 |             [01;36m[K__glibcxx_assert[m[K(_M_alloc == __other._M_alloc);
+      |             [01;36m[K^~~~~~~~~~~~~~~~[m[K
+In file included from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/rtcm3.h:6[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/Interface_rtk/th_rtk_interface.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/rtk_driver.h:5[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/src/rtk_driver.cpp:1[m[K:
+[01m[K/usr/include/c++/11/bits/node_handle.h:[m[K In member function ‘[01m[Kstd::_Node_handle<_Key, _Value, _NodeAlloc>::key_type& std::_Node_handle<_Key, _Value, _NodeAlloc>::key() const[m[K’:
+[01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/BaseSDC.h:15:14:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before ‘[01m[Kunsigned[m[K’
+   15 | #define bool [01;31m[Kunsigned[m[K char
+      |              [01;31m[K^~~~~~~~[m[K
+[01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/BaseSDC.h:15:14:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K)[m[K’ before ‘[01m[Kunsigned[m[K’
+In file included from [01m[K/usr/include/c++/11/string:38[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/serial_port.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/rtk_driver.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/src/rtk_driver.cpp:1[m[K:
+[01m[K/usr/include/c++/11/bits/node_handle.h:255:9:[m[K [01;36m[Knote: [m[Kto match this ‘[01m[K([m[K’
+  255 |         [01;36m[K__glibcxx_assert[m[K(!this->empty());
+      |         [01;36m[K^~~~~~~~~~~~~~~~[m[K
+In file included from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/rtcm3.h:6[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/Interface_rtk/th_rtk_interface.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/rtk_driver.h:5[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/src/rtk_driver.cpp:1[m[K:
+[01m[K/usr/include/c++/11/bits/node_handle.h:[m[K In member function ‘[01m[Kstd::_Node_handle<_Key, _Value, _NodeAlloc>::mapped_type& std::_Node_handle<_Key, _Value, _NodeAlloc>::mapped() const[m[K’:
+[01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/BaseSDC.h:15:14:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before ‘[01m[Kunsigned[m[K’
+   15 | #define bool [01;31m[Kunsigned[m[K char
+      |              [01;31m[K^~~~~~~~[m[K
+[01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/BaseSDC.h:15:14:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K)[m[K’ before ‘[01m[Kunsigned[m[K’
+In file included from [01m[K/usr/include/c++/11/string:38[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/serial_port.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/rtk_driver.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/src/rtk_driver.cpp:1[m[K:
+[01m[K/usr/include/c++/11/bits/node_handle.h:262:9:[m[K [01;36m[Knote: [m[Kto match this ‘[01m[K([m[K’
+  262 |         [01;36m[K__glibcxx_assert[m[K(!this->empty());
+      |         [01;36m[K^~~~~~~~~~~~~~~~[m[K
+In file included from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/rtcm3.h:6[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/Interface_rtk/th_rtk_interface.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/rtk_driver.h:5[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/src/rtk_driver.cpp:1[m[K:
+[01m[K/usr/include/c++/11/bits/node_handle.h:[m[K In member function ‘[01m[Kstd::_Node_handle<_Value, _Value, _NodeAlloc>::value_type& std::_Node_handle<_Value, _Value, _NodeAlloc>::value() const[m[K’:
+[01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/BaseSDC.h:15:14:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before ‘[01m[Kunsigned[m[K’
+   15 | #define bool [01;31m[Kunsigned[m[K char
+      |              [01;31m[K^~~~~~~~[m[K
+[01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/BaseSDC.h:15:14:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K)[m[K’ before ‘[01m[Kunsigned[m[K’
+In file included from [01m[K/usr/include/c++/11/string:38[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/serial_port.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/rtk_driver.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/src/rtk_driver.cpp:1[m[K:
+[01m[K/usr/include/c++/11/bits/node_handle.h:345:9:[m[K [01;36m[Knote: [m[Kto match this ‘[01m[K([m[K’
+  345 |         [01;36m[K__glibcxx_assert[m[K(!this->empty());
+      |         [01;36m[K^~~~~~~~~~~~~~~~[m[K
+In file included from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/rtcm3.h:6[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/Interface_rtk/th_rtk_interface.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/rtk_driver.h:5[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/src/rtk_driver.cpp:1[m[K:
+[01m[K/usr/include/c++/11/bits/hashtable.h:[m[K In member function ‘[01m[Kstd::_Hashtable<_Key, _Value, _Alloc, _ExtractKey, _Equal, _Hash, _RangeHash, _Unused, _RehashPolicy, _Traits>::insert_return_type std::_Hashtable<_Key, _Value, _Alloc, _ExtractKey, _Equal, _Hash, _RangeHash, _Unused, _RehashPolicy, _Traits>::_M_reinsert_node(std::_Hashtable<_Key, _Value, _Alloc, _ExtractKey, _Equal, _Hash, _RangeHash, _Unused, _RehashPolicy, _Traits>::node_type&&)[m[K’:
+[01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/BaseSDC.h:15:14:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before ‘[01m[Kunsigned[m[K’
+   15 | #define bool [01;31m[Kunsigned[m[K char
+      |              [01;31m[K^~~~~~~~[m[K
+[01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/BaseSDC.h:15:14:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K)[m[K’ before ‘[01m[Kunsigned[m[K’
+In file included from [01m[K/usr/include/c++/11/string:38[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/serial_port.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/rtk_driver.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/src/rtk_driver.cpp:1[m[K:
+[01m[K/usr/include/c++/11/bits/hashtable.h:963:13:[m[K [01;36m[Knote: [m[Kto match this ‘[01m[K([m[K’
+  963 |             [01;36m[K__glibcxx_assert[m[K(get_allocator() == __nh.get_allocator());
+      |             [01;36m[K^~~~~~~~~~~~~~~~[m[K
+In file included from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/rtcm3.h:6[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/Interface_rtk/th_rtk_interface.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/rtk_driver.h:5[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/src/rtk_driver.cpp:1[m[K:
+[01m[K/usr/include/c++/11/bits/hashtable.h:[m[K In member function ‘[01m[Kstd::_Hashtable<_Key, _Value, _Alloc, _ExtractKey, _Equal, _Hash, _RangeHash, _Unused, _RehashPolicy, _Traits>::iterator std::_Hashtable<_Key, _Value, _Alloc, _ExtractKey, _Equal, _Hash, _RangeHash, _Unused, _RehashPolicy, _Traits>::_M_reinsert_node_multi(std::_Hashtable<_Key, _Value, _Alloc, _ExtractKey, _Equal, _Hash, _RangeHash, _Unused, _RehashPolicy, _Traits>::const_iterator, std::_Hashtable<_Key, _Value, _Alloc, _ExtractKey, _Equal, _Hash, _RangeHash, _Unused, _RehashPolicy, _Traits>::node_type&&)[m[K’:
+[01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/BaseSDC.h:15:14:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before ‘[01m[Kunsigned[m[K’
+   15 | #define bool [01;31m[Kunsigned[m[K char
+      |              [01;31m[K^~~~~~~~[m[K
+[01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/BaseSDC.h:15:14:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K)[m[K’ before ‘[01m[Kunsigned[m[K’
+In file included from [01m[K/usr/include/c++/11/string:38[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/serial_port.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/rtk_driver.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/src/rtk_driver.cpp:1[m[K:
+[01m[K/usr/include/c++/11/bits/hashtable.h:992:9:[m[K [01;36m[Knote: [m[Kto match this ‘[01m[K([m[K’
+  992 |         [01;36m[K__glibcxx_assert[m[K(get_allocator() == __nh.get_allocator());
+      |         [01;36m[K^~~~~~~~~~~~~~~~[m[K
+In file included from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/rtcm3.h:6[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/Interface_rtk/th_rtk_interface.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/rtk_driver.h:5[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/src/rtk_driver.cpp:1[m[K:
+[01m[K/usr/include/c++/11/bits/hashtable.h:[m[K In member function ‘[01m[Kvoid std::_Hashtable<_Key, _Value, _Alloc, _ExtractKey, _Equal, _Hash, _RangeHash, _Unused, _RehashPolicy, _Traits>::_M_merge_unique(_Compatible_Hashtable&)[m[K’:
+[01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/BaseSDC.h:15:14:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before ‘[01m[Kunsigned[m[K’
+   15 | #define bool [01;31m[Kunsigned[m[K char
+      |              [01;31m[K^~~~~~~~[m[K
+[01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/BaseSDC.h:15:14:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K)[m[K’ before ‘[01m[Kunsigned[m[K’
+In file included from [01m[K/usr/include/c++/11/string:38[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/serial_port.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/rtk_driver.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/src/rtk_driver.cpp:1[m[K:
+[01m[K/usr/include/c++/11/bits/hashtable.h:1052:11:[m[K [01;36m[Knote: [m[Kto match this ‘[01m[K([m[K’
+ 1052 |           [01;36m[K__glibcxx_assert[m[K(get_allocator() == __src.get_allocator());
+      |           [01;36m[K^~~~~~~~~~~~~~~~[m[K
+In file included from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/rtcm3.h:6[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/Interface_rtk/th_rtk_interface.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/rtk_driver.h:5[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/src/rtk_driver.cpp:1[m[K:
+[01m[K/usr/include/c++/11/bits/hashtable.h:[m[K In member function ‘[01m[Kvoid std::_Hashtable<_Key, _Value, _Alloc, _ExtractKey, _Equal, _Hash, _RangeHash, _Unused, _RehashPolicy, _Traits>::_M_merge_multi(_Compatible_Hashtable&)[m[K’:
+[01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/BaseSDC.h:15:14:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before ‘[01m[Kunsigned[m[K’
+   15 | #define bool [01;31m[Kunsigned[m[K char
+      |              [01;31m[K^~~~~~~~[m[K
+[01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/BaseSDC.h:15:14:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K)[m[K’ before ‘[01m[Kunsigned[m[K’
+In file included from [01m[K/usr/include/c++/11/string:38[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/serial_port.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/rtk_driver.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/src/rtk_driver.cpp:1[m[K:
+[01m[K/usr/include/c++/11/bits/hashtable.h:1080:11:[m[K [01;36m[Knote: [m[Kto match this ‘[01m[K([m[K’
+ 1080 |           [01;36m[K__glibcxx_assert[m[K(get_allocator() == __src.get_allocator());
+      |           [01;36m[K^~~~~~~~~~~~~~~~[m[K
+In file included from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/rtcm3.h:6[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/Interface_rtk/th_rtk_interface.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/rtk_driver.h:5[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/src/rtk_driver.cpp:1[m[K:
+[01m[K/usr/include/c++/11/bits/unordered_map.h:[m[K In member function ‘[01m[Kstd::unordered_map<_Key, _Tp, _Hash, _Pred, _Alloc>::node_type std::unordered_map<_Key, _Tp, _Hash, _Pred, _Alloc>::extract(std::unordered_map<_Key, _Tp, _Hash, _Pred, _Alloc>::const_iterator)[m[K’:
+[01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/BaseSDC.h:15:14:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before ‘[01m[Kunsigned[m[K’
+   15 | #define bool [01;31m[Kunsigned[m[K char
+      |              [01;31m[K^~~~~~~~[m[K
+[01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/BaseSDC.h:15:14:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K)[m[K’ before ‘[01m[Kunsigned[m[K’
+In file included from [01m[K/usr/include/c++/11/string:38[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/serial_port.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/rtk_driver.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/src/rtk_driver.cpp:1[m[K:
+[01m[K/usr/include/c++/11/bits/unordered_map.h:427:9:[m[K [01;36m[Knote: [m[Kto match this ‘[01m[K([m[K’
+  427 |         [01;36m[K__glibcxx_assert[m[K(__pos != end());
+      |         [01;36m[K^~~~~~~~~~~~~~~~[m[K
+In file included from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/rtcm3.h:6[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/Interface_rtk/th_rtk_interface.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/rtk_driver.h:5[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/src/rtk_driver.cpp:1[m[K:
+[01m[K/usr/include/c++/11/bits/unordered_map.h:[m[K In member function ‘[01m[Kstd::unordered_multimap<_Key, _Tp, _Hash, _Pred, _Alloc>::node_type std::unordered_multimap<_Key, _Tp, _Hash, _Pred, _Alloc>::extract(std::unordered_multimap<_Key, _Tp, _Hash, _Pred, _Alloc>::const_iterator)[m[K’:
+[01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/BaseSDC.h:15:14:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before ‘[01m[Kunsigned[m[K’
+   15 | #define bool [01;31m[Kunsigned[m[K char
+      |              [01;31m[K^~~~~~~~[m[K
+[01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/BaseSDC.h:15:14:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K)[m[K’ before ‘[01m[Kunsigned[m[K’
+In file included from [01m[K/usr/include/c++/11/string:38[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/serial_port.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/rtk_driver.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/src/rtk_driver.cpp:1[m[K:
+[01m[K/usr/include/c++/11/bits/unordered_map.h:1646:9:[m[K [01;36m[Knote: [m[Kto match this ‘[01m[K([m[K’
+ 1646 |         [01;36m[K__glibcxx_assert[m[K(__pos != end());
+      |         [01;36m[K^~~~~~~~~~~~~~~~[m[K
+In file included from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/rtcm3.h:6[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/Interface_rtk/th_rtk_interface.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/rtk_driver.h:5[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/src/rtk_driver.cpp:1[m[K:
+[01m[K/usr/include/c++/11/bits/stl_vector.h:[m[K In member function ‘[01m[Kvoid std::vector<_Tp, _Alloc>::swap(std::vector<_Tp, _Alloc>&)[m[K’:
+[01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/BaseSDC.h:15:14:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before ‘[01m[Kunsigned[m[K’
+   15 | #define bool [01;31m[Kunsigned[m[K char
+      |              [01;31m[K^~~~~~~~[m[K
+[01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/BaseSDC.h:15:14:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K)[m[K’ before ‘[01m[Kunsigned[m[K’
+In file included from [01m[K/usr/include/c++/11/string:38[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/serial_port.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/rtk_driver.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/src/rtk_driver.cpp:1[m[K:
+[01m[K/usr/include/c++/11/bits/stl_vector.h:1483:9:[m[K [01;36m[Knote: [m[Kto match this ‘[01m[K([m[K’
+ 1483 |         [01;36m[K__glibcxx_assert[m[K(_Alloc_traits::propagate_on_container_swap::value
+      |         [01;36m[K^~~~~~~~~~~~~~~~[m[K
+In file included from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/rtcm3.h:6[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/Interface_rtk/th_rtk_interface.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/rtk_driver.h:5[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/src/rtk_driver.cpp:1[m[K:
+[01m[K/usr/include/c++/11/bits/stl_bvector.h:[m[K In member function ‘[01m[Kstd::_Bit_reference& std::_Bit_reference::operator=(const std::_Bit_reference&)[m[K’:
+[01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/BaseSDC.h:15:14:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before ‘[01m[Kunsigned[m[K’
+   15 | #define bool [01;31m[Kunsigned[m[K char
+      |              [01;31m[K^~~~~~~~[m[K
+[01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/BaseSDC.h:15:14:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K;[m[K’ before ‘[01m[Kunsigned[m[K’
+In file included from [01m[K/usr/include/c++/11/vector:68[m[K,
+                 from [01m[K/usr/include/c++/11/functional:62[m[K,
+                 from [01m[K/usr/include/c++/11/pstl/glue_algorithm_defs.h:13[m[K,
+                 from [01m[K/usr/include/c++/11/algorithm:74[m[K,
+                 from [01m[K/opt/ros/humble/include/sensor_msgs/sensor_msgs/msg/detail/nav_sat_fix__struct.hpp:8[m[K,
+                 from [01m[K/opt/ros/humble/include/sensor_msgs/sensor_msgs/msg/nav_sat_fix.hpp:7[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/rtk_driver.h:10[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/src/rtk_driver.cpp:1[m[K:
+[01m[K/usr/include/c++/11/bits/stl_bvector.h:101:27:[m[K [01;31m[Kerror: [m[Kdeclaration of ‘[01m[Kunsigned char __x[m[K’ shadows a parameter
+  101 |     { return *this = bool([01;31m[K__x[m[K); }
+      |                           [01;31m[K^~~[m[K
+[01m[K/usr/include/c++/11/bits/stl_bvector.h:100:37:[m[K [01;36m[Knote: [m[K‘[01m[Kconst std::_Bit_reference& __x[m[K’ previously declared here
+  100 |     operator=([01;36m[Kconst _Bit_reference& __x[m[K) _GLIBCXX_NOEXCEPT
+      |               [01;36m[K~~~~~~~~~~~~~~~~~~~~~~^~~[m[K
+In file included from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/rtcm3.h:6[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/Interface_rtk/th_rtk_interface.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/rtk_driver.h:5[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/src/rtk_driver.cpp:1[m[K:
+[01m[K/usr/include/c++/11/bits/stl_bvector.h:[m[K In member function ‘[01m[Kunsigned char std::_Bit_reference::operator==(const std::_Bit_reference&) const[m[K’:
+[01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/BaseSDC.h:15:14:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before ‘[01m[Kunsigned[m[K’
+   15 | #define bool [01;31m[Kunsigned[m[K char
+      |              [01;31m[K^~~~~~~~[m[K
+[01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/BaseSDC.h:15:14:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K;[m[K’ before ‘[01m[Kunsigned[m[K’
+[01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/BaseSDC.h:15:14:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before ‘[01m[Kunsigned[m[K’
+[01m[K/usr/include/c++/11/bits/stl_bvector.h:[m[K In member function ‘[01m[Kunsigned char std::_Bit_reference::operator<(const std::_Bit_reference&) const[m[K’:
+[01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/BaseSDC.h:15:14:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before ‘[01m[Kunsigned[m[K’
+   15 | #define bool [01;31m[Kunsigned[m[K char
+      |              [01;31m[K^~~~~~~~[m[K
+[01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/BaseSDC.h:15:14:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K;[m[K’ before ‘[01m[Kunsigned[m[K’
+[01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/BaseSDC.h:15:14:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before ‘[01m[Kunsigned[m[K’
+[01m[K/usr/include/c++/11/bits/stl_bvector.h:[m[K At global scope:
+[01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/BaseSDC.h:15:14:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before ‘[01m[Kunsigned[m[K’
+   15 | #define bool [01;31m[Kunsigned[m[K char
+      |              [01;31m[K^~~~~~~~[m[K
+[01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/BaseSDC.h:15:14:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before ‘[01m[Kunsigned[m[K’
+   15 | #define bool [01;31m[Kunsigned[m[K char
+      |              [01;31m[K^~~~~~~~[m[K
+[01m[K/usr/include/c++/11/bits/stl_bvector.h:[m[K In member function ‘[01m[Kvoid std::vector<unsigned char, _Alloc>::swap(std::vector<unsigned char, _Alloc>&)[m[K’:
+[01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/BaseSDC.h:15:14:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before ‘[01m[Kunsigned[m[K’
+   15 | #define bool [01;31m[Kunsigned[m[K char
+      |              [01;31m[K^~~~~~~~[m[K
+[01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/BaseSDC.h:15:14:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K)[m[K’ before ‘[01m[Kunsigned[m[K’
+In file included from [01m[K/usr/include/c++/11/string:38[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/serial_port.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/rtk_driver.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/src/rtk_driver.cpp:1[m[K:
+[01m[K/usr/include/c++/11/bits/stl_bvector.h:979:9:[m[K [01;36m[Knote: [m[Kto match this ‘[01m[K([m[K’
+  979 |         [01;36m[K__glibcxx_assert[m[K(_Bit_alloc_traits::propagate_on_container_swap::value
+      |         [01;36m[K^~~~~~~~~~~~~~~~[m[K
+In file included from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/rtcm3.h:6[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/Interface_rtk/th_rtk_interface.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/rtk_driver.h:5[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/src/rtk_driver.cpp:1[m[K:
+[01m[K/usr/include/c++/11/bits/stl_bvector.h:[m[K In member function ‘[01m[Kstd::vector<unsigned char, _Alloc>::reference std::vector<unsigned char, _Alloc>::emplace_back(_Args&& ...)[m[K’:
+[01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/BaseSDC.h:15:14:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before ‘[01m[Kunsigned[m[K’
+   15 | #define bool [01;31m[Kunsigned[m[K char
+      |              [01;31m[K^~~~~~~~[m[K
+[01m[K/usr/include/c++/11/bits/stl_bvector.h:[m[K In member function ‘[01m[Kstd::vector<unsigned char, _Alloc>::iterator std::vector<unsigned char, _Alloc>::emplace(std::vector<unsigned char, _Alloc>::const_iterator, _Args&& ...)[m[K’:
+[01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/BaseSDC.h:15:14:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before ‘[01m[Kunsigned[m[K’
+   15 | #define bool [01;31m[Kunsigned[m[K char
+      |              [01;31m[K^~~~~~~~[m[K
+In file included from [01m[K/usr/include/c++/11/pstl/glue_algorithm_defs.h:13[m[K,
+                 from [01m[K/usr/include/c++/11/algorithm:74[m[K,
+                 from [01m[K/opt/ros/humble/include/sensor_msgs/sensor_msgs/msg/detail/nav_sat_fix__struct.hpp:8[m[K,
+                 from [01m[K/opt/ros/humble/include/sensor_msgs/sensor_msgs/msg/nav_sat_fix.hpp:7[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/rtk_driver.h:10[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/src/rtk_driver.cpp:1[m[K:
+[01m[K/usr/include/c++/11/functional:[m[K At global scope:
+[01m[K/usr/include/c++/11/functional:472:67:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+  472 |           enable_if<bool(tuple_size<_CallArgs>::value+1), _Functor[01;31m[K>[m[K::type;
+      |                                                                   [01;31m[K^[m[K
+[01m[K/usr/include/c++/11/functional:472:11:[m[K [01;31m[Kerror: [m[Kexpected nested-name-specifier
+  472 |           [01;31m[Kenable_if<bool(tuple_size<_CallArgs>::value+1), _Functor>[m[K::type;
+      |           [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/usr/include/c++/11/functional:476:31:[m[K [01;31m[Kerror: [m[K‘[01m[K__dependent[m[K’ was not declared in this scope
+  476 |           typename __cv_quals<[01;31m[K__dependent[m[K<_CallArgs>>::type,
+      |                               [01;31m[K^~~~~~~~~~~[m[K
+[01m[K/usr/include/c++/11/functional:476:43:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+  476 |           typename __cv_quals<__dependent<[01;31m[K_CallArgs[m[K>>::type,
+      |                                           [01;31m[K^~~~~~~~~[m[K
+[01m[K/usr/include/c++/11/functional:476:52:[m[K [01;31m[Kerror: [m[Kwrong number of template arguments (1, should be at least 2)
+  476 |           typename __cv_quals<__dependent<_CallArgs[01;31m[K>>[m[K::type,
+      |                                                    [01;31m[K^~[m[K
+[01m[K/usr/include/c++/11/functional:464:15:[m[K [01;36m[Knote: [m[Kprovided for ‘[01m[Ktemplate<class _Functor, class ... _Bound_args> template<class _Fn, class _CallArgs, class ... _BArgs> using _Res_type_impl = typename std::result_of<_Fn&(decltype (std::_Mu<typename std::remove_cv<_BArgs>::type, std::is_bind_expression<typename std::remove_cv<_BArgs>::type>::value, (std::is_placeholder<typename std::remove_cv<_BArgs>::type>::value > 0)>()(declval<_BArgs&>(), declval<_CallArgs&>()))&& ...)>::type[m[K’
+  464 |         using [01;36m[K_Res_type_impl[m[K
+      |               [01;36m[K^~~~~~~~~~~~~~[m[K
+[01m[K/usr/include/c++/11/functional:510:35:[m[K [01;31m[Kerror: [m[K‘[01m[K_Res_type_cv[m[K’ does not name a type; did you mean ‘[01m[K_Res_type[m[K’?
+  510 |                typename _Result = [01;31m[K_Res_type_cv[m[K<tuple<_Args...>, add_const>>
+      |                                   [01;31m[K^~~~~~~~~~~~[m[K
+      |                                   [32m[K_Res_type[m[K
+[01m[K/usr/include/c++/11/functional:510:47:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K>[m[K’ before ‘[01m[K<[m[K’ token
+  510 |                typename _Result = _Res_type_cv[01;31m[K<[m[Ktuple<_Args...>, add_const>>
+      |                                               [01;31m[K^[m[K
+[01m[K/usr/include/c++/11/functional:528:35:[m[K [01;31m[Kerror: [m[K‘[01m[K_Res_type_cv[m[K’ does not name a type; did you mean ‘[01m[K_Res_type[m[K’?
+  528 |                typename _Result = [01;31m[K_Res_type_cv[m[K<tuple<_Args...>, add_volatile>>
+      |                                   [01;31m[K^~~~~~~~~~~~[m[K
+      |                                   [32m[K_Res_type[m[K
+[01m[K/usr/include/c++/11/functional:528:47:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K>[m[K’ before ‘[01m[K<[m[K’ token
+  528 |                typename _Result = _Res_type_cv[01;31m[K<[m[Ktuple<_Args...>, add_volatile>>
+      |                                               [01;31m[K^[m[K
+[01m[K/usr/include/c++/11/functional:540:35:[m[K [01;31m[Kerror: [m[K‘[01m[K_Res_type_cv[m[K’ does not name a type; did you mean ‘[01m[K_Res_type[m[K’?
+  540 |                typename _Result = [01;31m[K_Res_type_cv[m[K<tuple<_Args...>, add_cv>>
+      |                                   [01;31m[K^~~~~~~~~~~~[m[K
+      |                                   [32m[K_Res_type[m[K
+[01m[K/usr/include/c++/11/functional:540:47:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K>[m[K’ before ‘[01m[K<[m[K’ token
+  540 |                typename _Result = _Res_type_cv[01;31m[K<[m[Ktuple<_Args...>, add_cv>>
+      |                                               [01;31m[K^[m[K
+In file included from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/rtcm3.h:6[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/Interface_rtk/th_rtk_interface.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/rtk_driver.h:5[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/src/rtk_driver.cpp:1[m[K:
+[01m[K/usr/include/c++/11/bit:[m[K In function ‘[01m[Kconstexpr _Tp std::__bit_ceil(_Tp)[m[K’:
+[01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/BaseSDC.h:15:14:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before ‘[01m[Kunsigned[m[K’
+   15 | #define bool [01;31m[Kunsigned[m[K char
+      |              [01;31m[K^~~~~~~~[m[K
+[01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/BaseSDC.h:15:14:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K)[m[K’ before ‘[01m[Kunsigned[m[K’
+In file included from [01m[K/usr/include/c++/11/string:38[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/serial_port.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/rtk_driver.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/src/rtk_driver.cpp:1[m[K:
+[01m[K/usr/include/c++/11/bit:275:11:[m[K [01;36m[Knote: [m[Kto match this ‘[01m[K([m[K’
+  275 |           [01;36m[K__glibcxx_assert[m[K( __shift_exponent != __int_traits<_Tp>::__digits );
+      |           [01;36m[K^~~~~~~~~~~~~~~~[m[K
+In file included from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/rtcm3.h:6[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/Interface_rtk/th_rtk_interface.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/rtk_driver.h:5[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/src/rtk_driver.cpp:1[m[K:
+[01m[K/usr/include/c++/11/bits/shared_ptr_base.h:[m[K In member function ‘[01m[Kstd::__shared_ptr_access<_Tp, _Lp, <anonymous>, <anonymous> >::element_type& std::__shared_ptr_access<_Tp, _Lp, <anonymous>, <anonymous> >::operator*() const[m[K’:
+[01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/BaseSDC.h:15:14:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before ‘[01m[Kunsigned[m[K’
+   15 | #define bool [01;31m[Kunsigned[m[K char
+      |              [01;31m[K^~~~~~~~[m[K
+[01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/BaseSDC.h:15:14:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K)[m[K’ before ‘[01m[Kunsigned[m[K’
+In file included from [01m[K/usr/include/c++/11/string:38[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/serial_port.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/rtk_driver.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/src/rtk_driver.cpp:1[m[K:
+[01m[K/usr/include/c++/11/bits/shared_ptr_base.h:979:9:[m[K [01;36m[Knote: [m[Kto match this ‘[01m[K([m[K’
+  979 |         [01;36m[K__glibcxx_assert[m[K(_M_get() != nullptr);
+      |         [01;36m[K^~~~~~~~~~~~~~~~[m[K
+In file included from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/rtcm3.h:6[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/Interface_rtk/th_rtk_interface.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/rtk_driver.h:5[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/src/rtk_driver.cpp:1[m[K:
+[01m[K/usr/include/c++/11/bits/shared_ptr_base.h:[m[K In member function ‘[01m[Kstd::__shared_ptr_access<_Tp, _Lp, 1, 0>::element_type& std::__shared_ptr_access<_Tp, _Lp, 1, 0>::operator[](std::ptrdiff_t) const[m[K’:
+[01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/BaseSDC.h:15:14:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before ‘[01m[Kunsigned[m[K’
+   15 | #define bool [01;31m[Kunsigned[m[K char
+      |              [01;31m[K^~~~~~~~[m[K
+[01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/BaseSDC.h:15:14:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K)[m[K’ before ‘[01m[Kunsigned[m[K’
+In file included from [01m[K/usr/include/c++/11/string:38[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/serial_port.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/rtk_driver.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/src/rtk_driver.cpp:1[m[K:
+[01m[K/usr/include/c++/11/bits/shared_ptr_base.h:1040:9:[m[K [01;36m[Knote: [m[Kto match this ‘[01m[K([m[K’
+ 1040 |         [01;36m[K__glibcxx_assert[m[K(_M_get() != nullptr);
+      |         [01;36m[K^~~~~~~~~~~~~~~~[m[K
+In file included from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/rtcm3.h:6[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/Interface_rtk/th_rtk_interface.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/rtk_driver.h:5[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/src/rtk_driver.cpp:1[m[K:
+[01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/BaseSDC.h:15:14:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before ‘[01m[Kunsigned[m[K’
+   15 | #define bool [01;31m[Kunsigned[m[K char
+      |              [01;31m[K^~~~~~~~[m[K
+[01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/BaseSDC.h:15:14:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K)[m[K’ before ‘[01m[Kunsigned[m[K’
+In file included from [01m[K/usr/include/c++/11/string:38[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/serial_port.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/rtk_driver.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/src/rtk_driver.cpp:1[m[K:
+[01m[K/usr/include/c++/11/bits/shared_ptr_base.h:1041:9:[m[K [01;36m[Knote: [m[Kto match this ‘[01m[K([m[K’
+ 1041 |         [01;36m[K__glibcxx_assert[m[K(!extent<_Tp>::value || __i < extent<_Tp>::value);
+      |         [01;36m[K^~~~~~~~~~~~~~~~[m[K
+In file included from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/rtcm3.h:6[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/Interface_rtk/th_rtk_interface.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/rtk_driver.h:5[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/src/rtk_driver.cpp:1[m[K:
+[01m[K/usr/include/c++/11/bits/shared_ptr_base.h:[m[K In member function ‘[01m[Kstd::__shared_ptr<_Tp, _Lp>::_SafeConv<_Yp> std::__shared_ptr<_Tp, _Lp>::reset(_Yp*)[m[K’:
+[01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/BaseSDC.h:15:14:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before ‘[01m[Kunsigned[m[K’
+   15 | #define bool [01;31m[Kunsigned[m[K char
+      |              [01;31m[K^~~~~~~~[m[K
+[01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/BaseSDC.h:15:14:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K)[m[K’ before ‘[01m[Kunsigned[m[K’
+In file included from [01m[K/usr/include/c++/11/string:38[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/serial_port.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/rtk_driver.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/src/rtk_driver.cpp:1[m[K:
+[01m[K/usr/include/c++/11/bits/shared_ptr_base.h:1279:11:[m[K [01;36m[Knote: [m[Kto match this ‘[01m[K([m[K’
+ 1279 |           [01;36m[K__glibcxx_assert[m[K(__p == nullptr || __p != _M_ptr);
+      |           [01;36m[K^~~~~~~~~~~~~~~~[m[K
+In file included from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/rtcm3.h:6[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/Interface_rtk/th_rtk_interface.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/rtk_driver.h:5[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/src/rtk_driver.cpp:1[m[K:
+[01m[K/usr/include/c++/11/backward/auto_ptr.h:[m[K In member function ‘[01m[Kstd::auto_ptr< <template-parameter-1-1> >::element_type& std::auto_ptr< <template-parameter-1-1> >::operator*() const[m[K’:
+[01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/BaseSDC.h:15:14:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before ‘[01m[Kunsigned[m[K’
+   15 | #define bool [01;31m[Kunsigned[m[K char
+      |              [01;31m[K^~~~~~~~[m[K
+[01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/BaseSDC.h:15:14:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K)[m[K’ before ‘[01m[Kunsigned[m[K’
+In file included from [01m[K/usr/include/c++/11/string:38[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/serial_port.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/rtk_driver.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/src/rtk_driver.cpp:1[m[K:
+[01m[K/usr/include/c++/11/backward/auto_ptr.h:185:9:[m[K [01;36m[Knote: [m[Kto match this ‘[01m[K([m[K’
+  185 |         [01;36m[K__glibcxx_assert[m[K(_M_ptr != 0);
+      |         [01;36m[K^~~~~~~~~~~~~~~~[m[K
+In file included from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/rtcm3.h:6[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/Interface_rtk/th_rtk_interface.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/rtk_driver.h:5[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/src/rtk_driver.cpp:1[m[K:
+[01m[K/usr/include/c++/11/backward/auto_ptr.h:[m[K In member function ‘[01m[Kstd::auto_ptr< <template-parameter-1-1> >::element_type* std::auto_ptr< <template-parameter-1-1> >::operator->() const[m[K’:
+[01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/BaseSDC.h:15:14:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before ‘[01m[Kunsigned[m[K’
+   15 | #define bool [01;31m[Kunsigned[m[K char
+      |              [01;31m[K^~~~~~~~[m[K
+[01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/BaseSDC.h:15:14:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K)[m[K’ before ‘[01m[Kunsigned[m[K’
+In file included from [01m[K/usr/include/c++/11/string:38[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/serial_port.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/rtk_driver.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/src/rtk_driver.cpp:1[m[K:
+[01m[K/usr/include/c++/11/backward/auto_ptr.h:198:9:[m[K [01;36m[Knote: [m[Kto match this ‘[01m[K([m[K’
+  198 |         [01;36m[K__glibcxx_assert[m[K(_M_ptr != 0);
+      |         [01;36m[K^~~~~~~~~~~~~~~~[m[K
+In file included from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/rtcm3.h:6[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/Interface_rtk/th_rtk_interface.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/rtk_driver.h:5[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/src/rtk_driver.cpp:1[m[K:
+[01m[K/usr/include/c++/11/bits/streambuf_iterator.h:[m[K In function ‘[01m[Ktypename __gnu_cxx::__enable_if<std::__is_char<_CharT2>::__value, void>::__type std::advance(std::istreambuf_iterator<_CharT, std::char_traits<_CharT> >&, _Distance)[m[K’:
+[01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/BaseSDC.h:15:14:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before ‘[01m[Kunsigned[m[K’
+   15 | #define bool [01;31m[Kunsigned[m[K char
+      |              [01;31m[K^~~~~~~~[m[K
+[01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/BaseSDC.h:15:14:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K)[m[K’ before ‘[01m[Kunsigned[m[K’
+In file included from [01m[K/usr/include/c++/11/string:38[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/serial_port.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/rtk_driver.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/src/rtk_driver.cpp:1[m[K:
+[01m[K/usr/include/c++/11/bits/streambuf_iterator.h:466:7:[m[K [01;36m[Knote: [m[Kto match this ‘[01m[K([m[K’
+  466 |       [01;36m[K__glibcxx_assert[m[K(__n > 0);
+      |       [01;36m[K^~~~~~~~~~~~~~~~[m[K
+In file included from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/rtcm3.h:6[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/Interface_rtk/th_rtk_interface.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/rtk_driver.h:5[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/src/rtk_driver.cpp:1[m[K:
+[01m[K/usr/include/c++/11/bits/locale_facets.tcc:[m[K In member function ‘[01m[Kvirtual _InIter std::num_get<_CharT, _InIter>::do_get(std::num_get<_CharT, _InIter>::iter_type, std::num_get<_CharT, _InIter>::iter_type, std::ios_base&, std::ios_base::iostate&, unsigned char&) const[m[K’:
+[01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/BaseSDC.h:15:14:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before ‘[01m[Kunsigned[m[K’
+   15 | #define bool [01;31m[Kunsigned[m[K char
+      |              [01;31m[K^~~~~~~~[m[K
+[01m[K/usr/include/c++/11/bits/locale_facets.tcc:[m[K In member function ‘[01m[K_OutIter std::num_put<_CharT, _OutIter>::_M_insert_int(_OutIter, std::ios_base&, _CharT, _ValueT) const[m[K’:
+[01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/BaseSDC.h:15:14:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before ‘[01m[Kunsigned[m[K’
+   15 | #define bool [01;31m[Kunsigned[m[K char
+      |              [01;31m[K^~~~~~~~[m[K
+In file included from [01m[K/usr/include/c++/11/bits/locale_facets.h:2682[m[K,
+                 from [01m[K/usr/include/c++/11/bits/basic_ios.h:37[m[K,
+                 from [01m[K/usr/include/c++/11/ios:44[m[K,
+                 from [01m[K/usr/include/c++/11/istream:38[m[K,
+                 from [01m[K/usr/include/c++/11/sstream:38[m[K,
+                 from [01m[K/opt/ros/humble/include/sensor_msgs/sensor_msgs/msg/detail/nav_sat_fix__traits.hpp:10[m[K,
+                 from [01m[K/opt/ros/humble/include/sensor_msgs/sensor_msgs/msg/nav_sat_fix.hpp:9[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/rtk_driver.h:10[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/src/rtk_driver.cpp:1[m[K:
+[01m[K/usr/include/c++/11/bits/locale_facets.tcc:916:21:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K)[m[K’ before ‘[01m[Kunsigned[m[K’
+  916 |                 if [32m[K([m[K[01;31m[Kb[m[Kool(__flags & ios_base::showpos)
+      |                    [32m[K~[m[K[01;31m[K^[m[K
+      |                     [32m[K)[m[K
+In file included from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/rtcm3.h:6[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/Interface_rtk/th_rtk_interface.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/rtk_driver.h:5[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/src/rtk_driver.cpp:1[m[K:
+[01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/BaseSDC.h:15:14:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before ‘[01m[Kunsigned[m[K’
+   15 | #define bool [01;31m[Kunsigned[m[K char
+      |              [01;31m[K^~~~~~~~[m[K
+In file included from [01m[K/usr/include/c++/11/bits/locale_facets.h:2682[m[K,
+                 from [01m[K/usr/include/c++/11/bits/basic_ios.h:37[m[K,
+                 from [01m[K/usr/include/c++/11/ios:44[m[K,
+                 from [01m[K/usr/include/c++/11/istream:38[m[K,
+                 from [01m[K/usr/include/c++/11/sstream:38[m[K,
+                 from [01m[K/opt/ros/humble/include/sensor_msgs/sensor_msgs/msg/detail/nav_sat_fix__traits.hpp:10[m[K,
+                 from [01m[K/opt/ros/humble/include/sensor_msgs/sensor_msgs/msg/nav_sat_fix.hpp:9[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/rtk_driver.h:10[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/src/rtk_driver.cpp:1[m[K:
+[01m[K/usr/include/c++/11/bits/locale_facets.tcc:923:18:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K)[m[K’ before ‘[01m[Kunsigned[m[K’
+  923 |         else if [32m[K([m[K[01;31m[Kb[m[Kool(__flags & ios_base::showbase) && __v)
+      |                 [32m[K~[m[K[01;31m[K^[m[K
+      |                  [32m[K)[m[K
+In file included from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/rtcm3.h:6[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/Interface_rtk/th_rtk_interface.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/rtk_driver.h:5[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/src/rtk_driver.cpp:1[m[K:
+[01m[K/usr/include/c++/11/ostream:[m[K In destructor ‘[01m[Kstd::basic_ostream<_CharT, _Traits>::sentry::~sentry()[m[K’:
+[01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/BaseSDC.h:15:14:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before ‘[01m[Kunsigned[m[K’
+   15 | #define bool [01;31m[Kunsigned[m[K char
+      |              [01;31m[K^~~~~~~~[m[K
+[01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/BaseSDC.h:15:14:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K)[m[K’ before ‘[01m[Kunsigned[m[K’
+In file included from [01m[K/usr/include/c++/11/istream:39[m[K,
+                 from [01m[K/usr/include/c++/11/sstream:38[m[K,
+                 from [01m[K/opt/ros/humble/include/sensor_msgs/sensor_msgs/msg/detail/nav_sat_fix__traits.hpp:10[m[K,
+                 from [01m[K/opt/ros/humble/include/sensor_msgs/sensor_msgs/msg/nav_sat_fix.hpp:9[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/rtk_driver.h:10[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/src/rtk_driver.cpp:1[m[K:
+[01m[K/usr/include/c++/11/ostream:472:12:[m[K [01;36m[Knote: [m[Kto match this ‘[01m[K([m[K’
+  472 |         if [01;36m[K([m[Kbool(_M_os.flags() & ios_base::unitbuf) && !uncaught_exception())
+      |            [01;36m[K^[m[K
+In file included from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/rtcm3.h:6[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/Interface_rtk/th_rtk_interface.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/rtk_driver.h:5[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/src/rtk_driver.cpp:1[m[K:
+[01m[K/usr/include/c++/11/bits/istream.tcc:[m[K In constructor ‘[01m[Kstd::basic_istream<_CharT, _Traits>::sentry::sentry(std::basic_istream<_CharT, _Traits>&, unsigned char)[m[K’:
+[01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/RTIEDLL/BaseSDC.h:15:14:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before ‘[01m[Kunsigned[m[K’
+   15 | #define bool [01;31m[Kunsigned[m[K char
+      |              [01;31m[K^~~~~~~~[m[K
+In file included from [01m[K/usr/include/c++/11/istream:1016[m[K,
+                 from [01m[K/usr/include/c++/11/sstream:38[m[K,
+                 from [01m[K/opt/ros/humble/include/sensor_msgs/sensor_msgs/msg/detail/nav_sat_fix__traits.hpp:10[m[K,
+                 from [01m[K/opt/ros/humble/include/sensor_msgs/sensor_msgs/msg/nav_sat_fix.hpp:9[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/rtk_driver.h:10[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/src/rtk_driver.cpp:1[m[K:
+[01m[K/usr/include/c++/11/bits/istream.tcc:55:29:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K)[m[K’ before ‘[01m[Kunsigned[m[K’
+   55 |             if [32m[K([m[K!__noskip &&[01;31m[K [m[Kbool(__in.flags() & ios_base::skipws))
+      |                [32m[K~[m[K            [01;31m[K^[m[K
+      |                             [32m[K)[m[K
+In file included from [01m[K/usr/include/c++/11/string:43[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/serial_port.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/rtk_driver.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/src/rtk_driver.cpp:1[m[K:
+[01m[K/usr/include/c++/11/bits/localefwd.h:[m[K At global scope:
+[01m[K/usr/include/c++/11/bits/localefwd.h:196:42:[m[K [01;31m[Kerror: [m[Ktemplate parameter ‘[01m[Kbool _Intl[m[K’
+  196 |   template<typename _CharT, bool _Intl = [01;31m[Kfalse[m[K>
+      |                                          [01;31m[K^~~~~[m[K
+In file included from [01m[K/usr/include/c++/11/locale:41[m[K,
+                 from [01m[K/usr/include/c++/11/iomanip:43[m[K,
+                 from [01m[K/opt/ros/humble/include/rosidl_runtime_cpp/rosidl_runtime_cpp/traits.hpp:20[m[K,
+                 from [01m[K/opt/ros/humble/include/sensor_msgs/sensor_msgs/msg/detail/nav_sat_fix__traits.hpp:15[m[K,
+                 from [01m[K/opt/ros/humble/include/sensor_msgs/sensor_msgs/msg/nav_sat_fix.hpp:9[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/rtk_driver.h:10[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/src/rtk_driver.cpp:1[m[K:
+[01m[K/usr/include/c++/11/bits/locale_facets_nonio.h:1024:11:[m[K [01;36m[Knote: [m[Kredeclared here as ‘[01m[Kunsigned char _Intl[m[K’
+ 1024 |     class [01;36m[Kmoneypunct[m[K : public locale::facet, public money_base
+      |           [01;36m[K^~~~~~~~~~[m[K
+[01m[K/usr/include/c++/11/bits/locale_facets_nonio.h:1375:43:[m[K [01;31m[Kerror: [m[Ktemplate definition of non-template ‘[01m[Kstd::locale::id std::__cxx11::moneypunct<_CharT, (((int)_Intl) != 0)>::id[m[K’
+ 1375 |     locale::id moneypunct<_CharT, _Intl>::[01;31m[Kid[m[K;
+      |                                           [01;31m[K^~[m[K
+[01m[K/usr/include/c++/11/bits/locale_facets_nonio.h:1378:43:[m[K [01;31m[Kerror: [m[Ktemplate definition of non-template ‘[01m[Kconst unsigned char std::__cxx11::moneypunct<_CharT, (((int)_Intl) != 0)>::intl[m[K’
+ 1378 |     const bool moneypunct<_CharT, _Intl>::[01;31m[Kintl[m[K;
+      |                                           [01;31m[K^~~~[m[K
+[01m[K/usr/include/c++/11/bits/locale_facets_nonio.h:1381:41:[m[K [01;31m[Kerror: [m[Kinvalid use of incomplete type ‘[01m[Kclass std::__cxx11::moneypunct<char, true>[m[K’
+ 1381 |     moneypunct<char, true>::~moneypunct([01;31m[K)[m[K;
+      |                                         [01;31m[K^[m[K
+In file included from [01m[K/usr/include/c++/11/string:43[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/serial_port.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/rtk_driver.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/src/rtk_driver.cpp:1[m[K:
+[01m[K/usr/include/c++/11/bits/localefwd.h:197:11:[m[K [01;36m[Knote: [m[Kdeclaration of ‘[01m[Kclass std::__cxx11::moneypunct<char, true>[m[K’
+  197 |     class [01;36m[Kmoneypunct[m[K;
+      |           [01;36m[K^~~~~~~~~~[m[K
+In file included from [01m[K/usr/include/c++/11/locale:41[m[K,
+                 from [01m[K/usr/include/c++/11/iomanip:43[m[K,
+                 from [01m[K/opt/ros/humble/include/rosidl_runtime_cpp/rosidl_runtime_cpp/traits.hpp:20[m[K,
+                 from [01m[K/opt/ros/humble/include/sensor_msgs/sensor_msgs/msg/detail/nav_sat_fix__traits.hpp:15[m[K,
+                 from [01m[K/opt/ros/humble/include/sensor_msgs/sensor_msgs/msg/nav_sat_fix.hpp:9[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/rtk_driver.h:10[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/src/rtk_driver.cpp:1[m[K:
+[01m[K/usr/include/c++/11/bits/locale_facets_nonio.h:1384:42:[m[K [01;31m[Kerror: [m[Kinvalid use of incomplete type ‘[01m[Kclass std::__cxx11::moneypunct<char, false>[m[K’
+ 1384 |     moneypunct<char, false>::~moneypunct([01;31m[K)[m[K;
+      |                                          [01;31m[K^[m[K
+In file included from [01m[K/usr/include/c++/11/string:43[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/serial_port.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/rtk_driver.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/src/rtk_driver.cpp:1[m[K:
+[01m[K/usr/include/c++/11/bits/localefwd.h:197:11:[m[K [01;36m[Knote: [m[Kdeclaration of ‘[01m[Kclass std::__cxx11::moneypunct<char, false>[m[K’
+  197 |     class [01;36m[Kmoneypunct[m[K;
+      |           [01;36m[K^~~~~~~~~~[m[K
+In file included from [01m[K/usr/include/c++/11/locale:41[m[K,
+                 from [01m[K/usr/include/c++/11/iomanip:43[m[K,
+                 from [01m[K/opt/ros/humble/include/rosidl_runtime_cpp/rosidl_runtime_cpp/traits.hpp:20[m[K,
+                 from [01m[K/opt/ros/humble/include/sensor_msgs/sensor_msgs/msg/detail/nav_sat_fix__traits.hpp:15[m[K,
+                 from [01m[K/opt/ros/humble/include/sensor_msgs/sensor_msgs/msg/nav_sat_fix.hpp:9[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/rtk_driver.h:10[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/src/rtk_driver.cpp:1[m[K:
+[01m[K/usr/include/c++/11/bits/locale_facets_nonio.h:1388:77:[m[K [01;31m[Kerror: [m[Kinvalid use of incomplete type ‘[01m[Kclass std::__cxx11::moneypunct<char, true>[m[K’
+ 1388 |     moneypunct<char, true>::_M_initialize_moneypunct(__c_locale, const char*[01;31m[K)[m[K;
+      |                                                                             [01;31m[K^[m[K
+In file included from [01m[K/usr/include/c++/11/string:43[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/serial_port.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/rtk_driver.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/src/rtk_driver.cpp:1[m[K:
+[01m[K/usr/include/c++/11/bits/localefwd.h:197:11:[m[K [01;36m[Knote: [m[Kdeclaration of ‘[01m[Kclass std::__cxx11::moneypunct<char, true>[m[K’
+  197 |     class [01;36m[Kmoneypunct[m[K;
+      |           [01;36m[K^~~~~~~~~~[m[K
+In file included from [01m[K/usr/include/c++/11/locale:41[m[K,
+                 from [01m[K/usr/include/c++/11/iomanip:43[m[K,
+                 from [01m[K/opt/ros/humble/include/rosidl_runtime_cpp/rosidl_runtime_cpp/traits.hpp:20[m[K,
+                 from [01m[K/opt/ros/humble/include/sensor_msgs/sensor_msgs/msg/detail/nav_sat_fix__traits.hpp:15[m[K,
+                 from [01m[K/opt/ros/humble/include/sensor_msgs/sensor_msgs/msg/nav_sat_fix.hpp:9[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/rtk_driver.h:10[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/src/rtk_driver.cpp:1[m[K:
+[01m[K/usr/include/c++/11/bits/locale_facets_nonio.h:1392:78:[m[K [01;31m[Kerror: [m[Kinvalid use of incomplete type ‘[01m[Kclass std::__cxx11::moneypunct<char, false>[m[K’
+ 1392 |     moneypunct<char, false>::_M_initialize_moneypunct(__c_locale, const char*[01;31m[K)[m[K;
+      |                                                                              [01;31m[K^[m[K
+In file included from [01m[K/usr/include/c++/11/string:43[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/serial_port.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/rtk_driver.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/src/rtk_driver.cpp:1[m[K:
+[01m[K/usr/include/c++/11/bits/localefwd.h:197:11:[m[K [01;36m[Knote: [m[Kdeclaration of ‘[01m[Kclass std::__cxx11::moneypunct<char, false>[m[K’
+  197 |     class [01;36m[Kmoneypunct[m[K;
+      |           [01;36m[K^~~~~~~~~~[m[K
+In file included from [01m[K/usr/include/c++/11/locale:41[m[K,
+                 from [01m[K/usr/include/c++/11/iomanip:43[m[K,
+                 from [01m[K/opt/ros/humble/include/rosidl_runtime_cpp/rosidl_runtime_cpp/traits.hpp:20[m[K,
+                 from [01m[K/opt/ros/humble/include/sensor_msgs/sensor_msgs/msg/detail/nav_sat_fix__traits.hpp:15[m[K,
+                 from [01m[K/opt/ros/humble/include/sensor_msgs/sensor_msgs/msg/nav_sat_fix.hpp:9[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/rtk_driver.h:10[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/src/rtk_driver.cpp:1[m[K:
+[01m[K/usr/include/c++/11/bits/locale_facets_nonio.h:1396:44:[m[K [01;31m[Kerror: [m[Kinvalid use of incomplete type ‘[01m[Kclass std::__cxx11::moneypunct<wchar_t, true>[m[K’
+ 1396 |     moneypunct<wchar_t, true>::~moneypunct([01;31m[K)[m[K;
+      |                                            [01;31m[K^[m[K
+In file included from [01m[K/usr/include/c++/11/string:43[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/serial_port.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/rtk_driver.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/src/rtk_driver.cpp:1[m[K:
+[01m[K/usr/include/c++/11/bits/localefwd.h:197:11:[m[K [01;36m[Knote: [m[Kdeclaration of ‘[01m[Kclass std::__cxx11::moneypunct<wchar_t, true>[m[K’
+  197 |     class [01;36m[Kmoneypunct[m[K;
+      |           [01;36m[K^~~~~~~~~~[m[K
+In file included from [01m[K/usr/include/c++/11/locale:41[m[K,
+                 from [01m[K/usr/include/c++/11/iomanip:43[m[K,
+                 from [01m[K/opt/ros/humble/include/rosidl_runtime_cpp/rosidl_runtime_cpp/traits.hpp:20[m[K,
+                 from [01m[K/opt/ros/humble/include/sensor_msgs/sensor_msgs/msg/detail/nav_sat_fix__traits.hpp:15[m[K,
+                 from [01m[K/opt/ros/humble/include/sensor_msgs/sensor_msgs/msg/nav_sat_fix.hpp:9[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/rtk_driver.h:10[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/src/rtk_driver.cpp:1[m[K:
+[01m[K/usr/include/c++/11/bits/locale_facets_nonio.h:1399:45:[m[K [01;31m[Kerror: [m[Kinvalid use of incomplete type ‘[01m[Kclass std::__cxx11::moneypunct<wchar_t, false>[m[K’
+ 1399 |     moneypunct<wchar_t, false>::~moneypunct([01;31m[K)[m[K;
+      |                                             [01;31m[K^[m[K
+In file included from [01m[K/usr/include/c++/11/string:43[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/serial_port.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/rtk_driver.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/src/rtk_driver.cpp:1[m[K:
+[01m[K/usr/include/c++/11/bits/localefwd.h:197:11:[m[K [01;36m[Knote: [m[Kdeclaration of ‘[01m[Kclass std::__cxx11::moneypunct<wchar_t, false>[m[K’
+  197 |     class [01;36m[Kmoneypunct[m[K;
+      |           [01;36m[K^~~~~~~~~~[m[K
+In file included from [01m[K/usr/include/c++/11/locale:41[m[K,
+                 from [01m[K/usr/include/c++/11/iomanip:43[m[K,
+                 from [01m[K/opt/ros/humble/include/rosidl_runtime_cpp/rosidl_runtime_cpp/traits.hpp:20[m[K,
+                 from [01m[K/opt/ros/humble/include/sensor_msgs/sensor_msgs/msg/detail/nav_sat_fix__traits.hpp:15[m[K,
+                 from [01m[K/opt/ros/humble/include/sensor_msgs/sensor_msgs/msg/nav_sat_fix.hpp:9[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/rtk_driver.h:10[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/src/rtk_driver.cpp:1[m[K:
+[01m[K/usr/include/c++/11/bits/locale_facets_nonio.h:1404:68:[m[K [01;31m[Kerror: [m[Kinvalid use of incomplete type ‘[01m[Kclass std::__cxx11::moneypunct<wchar_t, true>[m[K’
+ 1404 |                                                         const char*[01;31m[K)[m[K;
+      |                                                                    [01;31m[K^[m[K
+In file included from [01m[K/usr/include/c++/11/string:43[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/serial_port.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/rtk_driver.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/src/rtk_driver.cpp:1[m[K:
+[01m[K/usr/include/c++/11/bits/localefwd.h:197:11:[m[K [01;36m[Knote: [m[Kdeclaration of ‘[01m[Kclass std::__cxx11::moneypunct<wchar_t, true>[m[K’
+  197 |     class [01;36m[Kmoneypunct[m[K;
+      |           [01;36m[K^~~~~~~~~~[m[K
+In file included from [01m[K/usr/include/c++/11/locale:41[m[K,
+                 from [01m[K/usr/include/c++/11/iomanip:43[m[K,
+                 from [01m[K/opt/ros/humble/include/rosidl_runtime_cpp/rosidl_runtime_cpp/traits.hpp:20[m[K,
+                 from [01m[K/opt/ros/humble/include/sensor_msgs/sensor_msgs/msg/detail/nav_sat_fix__traits.hpp:15[m[K,
+                 from [01m[K/opt/ros/humble/include/sensor_msgs/sensor_msgs/msg/nav_sat_fix.hpp:9[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/rtk_driver.h:10[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/src/rtk_driver.cpp:1[m[K:
+[01m[K/usr/include/c++/11/bits/locale_facets_nonio.h:1409:69:[m[K [01;31m[Kerror: [m[Kinvalid use of incomplete type ‘[01m[Kclass std::__cxx11::moneypunct<wchar_t, false>[m[K’
+ 1409 |                                                          const char*[01;31m[K)[m[K;
+      |                                                                     [01;31m[K^[m[K
+In file included from [01m[K/usr/include/c++/11/string:43[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/serial_port.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/rtk_driver.h:4[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/src/rtk_driver.cpp:1[m[K:
+[01m[K/usr/include/c++/11/bits/localefwd.h:197:11:[m[K [01;36m[Knote: [m[Kdeclaration of ‘[01m[Kclass std::__cxx11::moneypunct<wchar_t, false>[m[K’
+  197 |     class [01;36m[Kmoneypunct[m[K;
+      |           [01;36m[K^~~~~~~~~~[m[K
+[01m[K/usr/include/c++/11/bits/localefwd.h:198:42:[m[K [01;31m[Kerror: [m[Ktemplate parameter ‘[01m[Kbool _Intl[m[K’
+  198 |   template<typename _CharT, bool _Intl = [01;31m[Kfalse[m[K>
+      |                                          [01;31m[K^~~~~[m[K
+In file included from [01m[K/usr/include/c++/11/locale:41[m[K,
+                 from [01m[K/usr/include/c++/11/iomanip:43[m[K,
+                 from [01m[K/opt/ros/humble/include/rosidl_runtime_cpp/rosidl_runtime_cpp/traits.hpp:20[m[K,
+                 from [01m[K/opt/ros/humble/include/sensor_msgs/sensor_msgs/msg/detail/nav_sat_fix__traits.hpp:15[m[K,
+                 from [01m[K/opt/ros/humble/include/sensor_msgs/sensor_msgs/msg/nav_sat_fix.hpp:9[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/rtk_driver.h:10[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/src/rtk_driver.cpp:1[m[K:
+[01m[K/usr/include/c++/11/bits/locale_facets_nonio.h:1414:11:[m[K [01;36m[Knote: [m[Kredeclared here as ‘[01m[Kunsigned char _Intl[m[K’
+ 1414 |     class [01;36m[Kmoneypunct_byname[m[K : public moneypunct<_CharT, _Intl>
+      |           [01;36m[K^~~~~~~~~~~~~~~~~[m[K
+[01m[K/usr/include/c++/11/bits/locale_facets_nonio.h:1448:50:[m[K [01;31m[Kerror: [m[Ktemplate definition of non-template ‘[01m[Kconst unsigned char std::__cxx11::moneypunct_byname<_CharT, (((int)_Intl) != 0)>::intl[m[K’
+ 1448 |     const bool moneypunct_byname<_CharT, _Intl>::[01;31m[Kintl[m[K;
+      |                                                  [01;31m[K^~~~[m[K
+In file included from [01m[K/usr/include/c++/11/bits/locale_facets_nonio.h:2031[m[K,
+                 from [01m[K/usr/include/c++/11/locale:41[m[K,
+                 from [01m[K/usr/include/c++/11/iomanip:43[m[K,
+                 from [01m[K/opt/ros/humble/include/rosidl_runtime_cpp/rosidl_runtime_cpp/traits.hpp:20[m[K,
+                 from [01m[K/opt/ros/humble/include/sensor_msgs/sensor_msgs/msg/detail/nav_sat_fix__traits.hpp:15[m[K,
+                 from [01m[K/opt/ros/humble/include/sensor_msgs/sensor_msgs/msg/nav_sat_fix.hpp:9[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/rtk_driver.h:10[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/src/rtk_driver.cpp:1[m[K:
+[01m[K/usr/include/c++/11/bits/locale_facets_nonio.tcc:1408:25:[m[K [01;31m[Kerror: [m[Kexplicit instantiation of ‘[01m[Kclass std::__cxx11::moneypunct<char, false>[m[K’ before definition of template
+ 1408 |   extern template class [01;31m[Kmoneypunct<char, false>[m[K;
+      |                         [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/usr/include/c++/11/bits/locale_facets_nonio.tcc:1409:25:[m[K [01;31m[Kerror: [m[Kexplicit instantiation of ‘[01m[Kclass std::__cxx11::moneypunct<char, true>[m[K’ before definition of template
+ 1409 |   extern template class [01;31m[Kmoneypunct<char, true>[m[K;
+      |                         [01;31m[K^~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/usr/include/c++/11/bits/locale_facets_nonio.tcc:1410:25:[m[K [01;31m[Kerror: [m[Kexplicit instantiation of ‘[01m[Kclass std::__cxx11::moneypunct_byname<char, false>[m[K’ before definition of template
+ 1410 |   extern template class [01;31m[Kmoneypunct_byname<char, false>[m[K;
+      |                         [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/usr/include/c++/11/bits/locale_facets_nonio.tcc:1411:25:[m[K [01;31m[Kerror: [m[Kexplicit instantiation of ‘[01m[Kclass std::__cxx11::moneypunct_byname<char, true>[m[K’ before definition of template
+ 1411 |   extern template class [01;31m[Kmoneypunct_byname<char, true>[m[K;
+      |                         [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/usr/include/c++/11/bits/locale_facets_nonio.tcc:1483:25:[m[K [01;31m[Kerror: [m[Kexplicit instantiation of ‘[01m[Kclass std::__cxx11::moneypunct<wchar_t, false>[m[K’ before definition of template
+ 1483 |   extern template class [01;31m[Kmoneypunct<wchar_t, false>[m[K;
+      |                         [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/usr/include/c++/11/bits/locale_facets_nonio.tcc:1484:25:[m[K [01;31m[Kerror: [m[Kexplicit instantiation of ‘[01m[Kclass std::__cxx11::moneypunct<wchar_t, true>[m[K’ before definition of template
+ 1484 |   extern template class [01;31m[Kmoneypunct<wchar_t, true>[m[K;
+      |                         [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/usr/include/c++/11/bits/locale_facets_nonio.tcc:1485:25:[m[K [01;31m[Kerror: [m[Kexplicit instantiation of ‘[01m[Kclass std::__cxx11::moneypunct_byname<wchar_t, false>[m[K’ before definition of template
+ 1485 |   extern template class [01;31m[Kmoneypunct_byname<wchar_t, false>[m[K;
+      |                         [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/usr/include/c++/11/bits/locale_facets_nonio.tcc:1486:25:[m[K [01;31m[Kerror: [m[Kexplicit instantiation of ‘[01m[Kclass std::__cxx11::moneypunct_byname<wchar_t, true>[m[K’ before definition of template
+ 1486 |   extern template class [01;31m[Kmoneypunct_byname<wchar_t, true>[m[K;
+      |                         [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+In file included from [01m[K/opt/ros/humble/include/sensor_msgs/sensor_msgs/msg/detail/nav_sat_fix__traits.hpp:15[m[K,
+                 from [01m[K/opt/ros/humble/include/sensor_msgs/sensor_msgs/msg/nav_sat_fix.hpp:9[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/rtk_driver.h:10[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/src/rtk_driver.cpp:1[m[K:
+[01m[K/opt/ros/humble/include/rosidl_runtime_cpp/rosidl_runtime_cpp/traits.hpp:69:13:[m[K [01;31m[Kerror: [m[Kredefinition of ‘[01m[Kvoid rosidl_generator_traits::value_to_yaml(uint8_t, std::ostream&)[m[K’
+   69 | inline void [01;31m[Kvalue_to_yaml[m[K(uint8_t value, std::ostream & out)
+      |             [01;31m[K^~~~~~~~~~~~~[m[K
+[01m[K/opt/ros/humble/include/rosidl_runtime_cpp/rosidl_runtime_cpp/traits.hpp:27:13:[m[K [01;36m[Knote: [m[K‘[01m[Kvoid rosidl_generator_traits::value_to_yaml(unsigned char, std::ostream&)[m[K’ previously defined here
+   27 | inline void [01;36m[Kvalue_to_yaml[m[K(bool value, std::ostream & out)
+      |             [01;36m[K^~~~~~~~~~~~~[m[K
+[01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/src/rtk_driver.cpp:[m[K In function ‘[01m[Kvoid parseGGA(const string&, sensor_msgs::msg::NavSatFix&)[m[K’:
+[01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/src/rtk_driver.cpp:106:24:[m[K [01;31m[Kerror: [m[Kinvalid user-defined conversion from ‘[01m[Kstd::basic_istream<char>[m[K’ to ‘[01m[Kbool[m[K’ [[01;31m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-fpermissive-fpermissive]8;;[m[K]
+  106 |     while ([01;31m[Kstd::getline(iss, token, ',')[m[K) {
+      |            [01;31m[K~~~~~~~~~~~~^~~~~~~~~~~~~~~~~[m[K
+In file included from [01m[K/usr/include/c++/11/ios:44[m[K,
+                 from [01m[K/usr/include/c++/11/istream:38[m[K,
+                 from [01m[K/usr/include/c++/11/sstream:38[m[K,
+                 from [01m[K/opt/ros/humble/include/sensor_msgs/sensor_msgs/msg/detail/nav_sat_fix__traits.hpp:10[m[K,
+                 from [01m[K/opt/ros/humble/include/sensor_msgs/sensor_msgs/msg/nav_sat_fix.hpp:9[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/rtk_driver.h:10[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/src/rtk_driver.cpp:1[m[K:
+[01m[K/usr/include/c++/11/bits/basic_ios.h:117:16:[m[K [01;36m[Knote: [m[Kcandidate is: ‘[01m[Kstd::basic_ios<_CharT, _Traits>::operator unsigned char() const [with _CharT = char; _Traits = std::char_traits<char>][m[K’ (near match)
+  117 |       explicit [01;36m[Koperator[m[K bool() const
+      |                [01;36m[K^~~~~~~~[m[K
+[01m[K/usr/include/c++/11/bits/basic_ios.h:117:16:[m[K [01;36m[Knote: [m[K  return type ‘[01m[Kunsigned char[m[K’ of explicit conversion function cannot be converted to ‘[01m[Kbool[m[K’ with a qualification conversion
+[01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/src/rtk_driver.cpp:[m[K In static member function ‘[01m[Kstatic void RtkDriver::rtcmDataCallback(const rtcm_t*, const rtcm_t*)[m[K’:
+[01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/src/rtk_driver.cpp:206:48:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Krtcm_rover_data[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+  206 | void RtkDriver::rtcmDataCallback([01;35m[Kconst rtcm_t* rtcm_rover_data[m[K, const rtcm_t* rtcm_base_data) {
+      |                                  [01;35m[K~~~~~~~~~~~~~~^~~~~~~~~~~~~~~[m[K
+[01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/src/rtk_driver.cpp:206:79:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Krtcm_base_data[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+  206 | void RtkDriver::rtcmDataCallback(const rtcm_t* rtcm_rover_data, [01;35m[Kconst rtcm_t* rtcm_base_data[m[K) {
+      |                                                                 [01;35m[K~~~~~~~~~~~~~~^~~~~~~~~~~~~~[m[K
+gmake[2]: *** [CMakeFiles/rtk_node.dir/build.make:90: CMakeFiles/rtk_node.dir/src/rtk_driver.cpp.o] Error 1
+gmake[2]: *** Waiting for unfinished jobs....
+gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/rtk_node.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

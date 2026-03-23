@@ -1,0 +1,3 @@
+[35m[1mConsolidate compiler generated dependencies of target rtk_node[0m
+[ 20%] [32mBuilding CXX object CMakeFiles/rtk_node.dir/src/rtk_driver.cpp.o[0m
+[ 40%] [32mBuilding CXX object CMakeFiles/rtk_node.dir/src/rtk_node.cpp.o[0m

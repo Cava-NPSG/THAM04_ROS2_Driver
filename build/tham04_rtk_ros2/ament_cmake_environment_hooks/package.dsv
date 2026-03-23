@@ -1,0 +1,4 @@
+source;share/tham04_rtk_ros2/local_setup.bash
+source;share/tham04_rtk_ros2/local_setup.dsv
+source;share/tham04_rtk_ros2/local_setup.sh
+source;share/tham04_rtk_ros2/local_setup.zsh

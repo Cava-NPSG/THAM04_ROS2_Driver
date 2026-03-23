@@ -1,0 +1,32 @@
+[01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/src/rtk_driver.cpp:12:3:[m[K [01;31m[Kerror: [m[Kconflicting declaration ‘[01m[Ktypedef struct RTK_LOCATION_RTKData_NMEA RTK_LOCATION_RTKData_NMEA[m[K’
+   12 | } [01;31m[KRTK_LOCATION_RTKData_NMEA[m[K;
+      |   [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+In file included from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/src/rtk_driver.cpp:1[m[K:
+[01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/rtk_driver.h:16:3:[m[K [01;36m[Knote: [m[Kprevious declaration as ‘[01m[Ktypedef struct RTK_LOCATION_RTKData_NMEA RTK_LOCATION_RTKData_NMEA[m[K’
+   16 | } [01;36m[KRTK_LOCATION_RTKData_NMEA[m[K;
+      |   [01;36m[K^~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/src/rtk_driver.cpp:17:3:[m[K [01;31m[Kerror: [m[Kconflicting declaration ‘[01m[Ktypedef struct RTK_LOCATION_SPPData_NMEA RTK_LOCATION_SPPData_NMEA[m[K’
+   17 | } [01;31m[KRTK_LOCATION_SPPData_NMEA[m[K;
+      |   [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+In file included from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/src/rtk_driver.cpp:1[m[K:
+[01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/rtk_driver.h:21:3:[m[K [01;36m[Knote: [m[Kprevious declaration as ‘[01m[Ktypedef struct RTK_LOCATION_SPPData_NMEA RTK_LOCATION_SPPData_NMEA[m[K’
+   21 | } [01;36m[KRTK_LOCATION_SPPData_NMEA[m[K;
+      |   [01;36m[K^~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/src/rtk_driver.cpp:22:3:[m[K [01;31m[Kerror: [m[Kconflicting declaration ‘[01m[Ktypedef struct rtcm_t rtcm_t[m[K’
+   22 | } [01;31m[Krtcm_t[m[K;
+      |   [01;31m[K^~~~~~[m[K
+In file included from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/src/rtk_driver.cpp:1[m[K:
+[01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/rtk_driver.h:26:3:[m[K [01;36m[Knote: [m[Kprevious declaration as ‘[01m[Ktypedef struct rtcm_t rtcm_t[m[K’
+   26 | } [01;36m[Krtcm_t[m[K;
+      |   [01;36m[K^~~~~~[m[K
+[01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/src/rtk_driver.cpp:[m[K In static member function ‘[01m[Kstatic void RtkDriver::rtcmDataCallback(const rtcm_t*, const rtcm_t*)[m[K’:
+[01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/src/rtk_driver.cpp:221:48:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Krtcm_rover_data[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+  221 | void RtkDriver::rtcmDataCallback([01;35m[Kconst rtcm_t* rtcm_rover_data[m[K, const rtcm_t* rtcm_base_data) {
+      |                                  [01;35m[K~~~~~~~~~~~~~~^~~~~~~~~~~~~~~[m[K
+[01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/src/rtk_driver.cpp:221:79:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Krtcm_base_data[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+  221 | void RtkDriver::rtcmDataCallback(const rtcm_t* rtcm_rover_data, [01;35m[Kconst rtcm_t* rtcm_base_data[m[K) {
+      |                                                                 [01;35m[K~~~~~~~~~~~~~~^~~~~~~~~~~~~~[m[K
+gmake[2]: *** [CMakeFiles/rtk_node.dir/build.make:90: CMakeFiles/rtk_node.dir/src/rtk_driver.cpp.o] Error 1
+gmake[2]: *** Waiting for unfinished jobs....
+gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/rtk_node.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

@@ -1,0 +1,23 @@
+In file included from [01m[K/home/znb00175/桌面/RTK/THAM04_RTK_RK3576_SDK/uart/uart.c:1[m[K:
+[01m[K/home/znb00175/桌面/RTK/THAM04_RTK_RK3576_SDK/uart/uart.h:18:10:[m[K [01;31m[Kfatal error: [m[Kfifo/myfifo.h: No such file or directory
+   18 | #include [01;31m[K"fifo/myfifo.h"[m[K
+      |          [01;31m[K^~~~~~~~~~~~~~~[m[K
+compilation terminated.
+In file included from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/rtk_driver.h:5[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/src/rtk_driver.cpp:1[m[K:
+[01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/Interface_rtk/th_rtk_interface.h:4:10:[m[K [01;31m[Kfatal error: [m[KRTIEDLL/rtcm3.h: No such file or directory
+    4 | #include [01;31m[K"RTIEDLL/rtcm3.h"[m[K
+      |          [01;31m[K^~~~~~~~~~~~~~~~~[m[K
+compilation terminated.
+gmake[2]: *** [CMakeFiles/rtk_node.dir/build.make:118: CMakeFiles/rtk_node.dir/home/znb00175/桌面/RTK/THAM04_RTK_RK3576_SDK/uart/uart.c.o] Error 1
+gmake[2]: *** Waiting for unfinished jobs....
+gmake[2]: *** [CMakeFiles/rtk_node.dir/build.make:90: CMakeFiles/rtk_node.dir/src/rtk_driver.cpp.o] Error 1
+In file included from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/rtk_driver.h:5[m[K,
+                 from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/src/rtk_node.cpp:3[m[K:
+[01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/Interface_rtk/th_rtk_interface.h:4:10:[m[K [01;31m[Kfatal error: [m[KRTIEDLL/rtcm3.h: No such file or directory
+    4 | #include [01;31m[K"RTIEDLL/rtcm3.h"[m[K
+      |          [01;31m[K^~~~~~~~~~~~~~~~~[m[K
+compilation terminated.
+gmake[2]: *** [CMakeFiles/rtk_node.dir/build.make:104: CMakeFiles/rtk_node.dir/src/rtk_node.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/rtk_node.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

@@ -1,0 +1,65 @@
+[0.008s] Invoking command in '/home/znb00175/桌面/RTK/tham04_rtk_ros2/build/tham04_rtk_ros2': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/znb00175/桌面/RTK/tham04_rtk_ros2 -DCMAKE_INSTALL_PREFIX=/home/znb00175/桌面/RTK/tham04_rtk_ros2/install/tham04_rtk_ros2
+[0.102s] -- The C compiler identification is GNU 11.4.0
+[0.165s] -- The CXX compiler identification is GNU 11.4.0
+[0.173s] -- Detecting C compiler ABI info
+[0.236s] -- Detecting C compiler ABI info - done
+[0.242s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.242s] -- Detecting C compile features
+[0.243s] -- Detecting C compile features - done
+[0.246s] -- Detecting CXX compiler ABI info
+[0.312s] -- Detecting CXX compiler ABI info - done
+[0.321s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.321s] -- Detecting CXX compile features
+[0.322s] -- Detecting CXX compile features - done
+[0.328s] -- Found ament_cmake: 1.3.13 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.452s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.521s] -- Found rclcpp: 16.0.18 (/opt/ros/humble/share/rclcpp/cmake)
+[0.558s] -- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.562s] -- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.568s] -- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.581s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.594s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.627s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.629s] -- Found rmw_fastrtps_cpp: 6.2.10 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[0.698s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  
+[0.718s] -- Found FastRTPS: /opt/ros/humble/include  
+[0.747s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.754s] -- Looking for pthread.h
+[0.815s] -- Looking for pthread.h - found
+[0.815s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[0.878s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[0.879s] -- Found Threads: TRUE  
+[0.919s] -- Found sensor_msgs: 4.9.1 (/opt/ros/humble/share/sensor_msgs/cmake)
+[0.993s] -- Configuring done
+[1.001s] -- Generating done
+[1.005s] -- Build files have been written to: /home/znb00175/桌面/RTK/tham04_rtk_ros2/build/tham04_rtk_ros2
+[1.013s] Invoked command in '/home/znb00175/桌面/RTK/tham04_rtk_ros2/build/tham04_rtk_ros2' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/znb00175/桌面/RTK/tham04_rtk_ros2 -DCMAKE_INSTALL_PREFIX=/home/znb00175/桌面/RTK/tham04_rtk_ros2/install/tham04_rtk_ros2
+[1.015s] Invoking command in '/home/znb00175/桌面/RTK/tham04_rtk_ros2/build/tham04_rtk_ros2': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/znb00175/桌面/RTK/tham04_rtk_ros2/build/tham04_rtk_ros2 -- -j24 -l24
+[1.057s] [ 20%] [32mBuilding CXX object CMakeFiles/rtk_node.dir/src/rtk_node.cpp.o[0m
+[1.059s] [ 60%] [32mBuilding CXX object CMakeFiles/rtk_node.dir/src/serial_port.cpp.o[0m
+[1.059s] [ 60%] [32mBuilding C object CMakeFiles/rtk_node.dir/home/znb00175/桌面/RTK/THAM04_RTK_RK3576_SDK/uart/uart.c.o[0m
+[1.059s] [ 80%] [32mBuilding CXX object CMakeFiles/rtk_node.dir/src/rtk_driver.cpp.o[0m
+[1.104s] In file included from [01m[K/home/znb00175/桌面/RTK/THAM04_RTK_RK3576_SDK/uart/uart.c:1[m[K:
+[1.104s] [01m[K/home/znb00175/桌面/RTK/THAM04_RTK_RK3576_SDK/uart/uart.h:18:10:[m[K [01;31m[Kfatal error: [m[Kfifo/myfifo.h: No such file or directory
+[1.104s]    18 | #include [01;31m[K"fifo/myfifo.h"[m[K
+[1.105s]       |          [01;31m[K^~~~~~~~~~~~~~~[m[K
+[1.105s] compilation terminated.
+[1.105s] In file included from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/rtk_driver.h:5[m[K,
+[1.105s]                  from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/src/rtk_driver.cpp:1[m[K:
+[1.105s] [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/Interface_rtk/th_rtk_interface.h:4:10:[m[K [01;31m[Kfatal error: [m[KRTIEDLL/rtcm3.h: No such file or directory
+[1.105s]     4 | #include [01;31m[K"RTIEDLL/rtcm3.h"[m[K
+[1.105s]       |          [01;31m[K^~~~~~~~~~~~~~~~~[m[K
+[1.105s] compilation terminated.
+[1.106s] gmake[2]: *** [CMakeFiles/rtk_node.dir/build.make:118: CMakeFiles/rtk_node.dir/home/znb00175/桌面/RTK/THAM04_RTK_RK3576_SDK/uart/uart.c.o] Error 1
+[1.106s] gmake[2]: *** Waiting for unfinished jobs....
+[1.106s] gmake[2]: *** [CMakeFiles/rtk_node.dir/build.make:90: CMakeFiles/rtk_node.dir/src/rtk_driver.cpp.o] Error 1
+[1.250s] In file included from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/rtk_driver.h:5[m[K,
+[1.250s]                  from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/src/rtk_node.cpp:3[m[K:
+[1.250s] [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/Interface_rtk/th_rtk_interface.h:4:10:[m[K [01;31m[Kfatal error: [m[KRTIEDLL/rtcm3.h: No such file or directory
+[1.250s]     4 | #include [01;31m[K"RTIEDLL/rtcm3.h"[m[K
+[1.250s]       |          [01;31m[K^~~~~~~~~~~~~~~~~[m[K
+[1.250s] compilation terminated.
+[1.252s] gmake[2]: *** [CMakeFiles/rtk_node.dir/build.make:104: CMakeFiles/rtk_node.dir/src/rtk_node.cpp.o] Error 1
+[1.257s] gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/rtk_node.dir/all] Error 2
+[1.257s] gmake: *** [Makefile:146: all] Error 2
+[1.260s] Invoked command in '/home/znb00175/桌面/RTK/tham04_rtk_ros2/build/tham04_rtk_ros2' returned '2': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/znb00175/桌面/RTK/tham04_rtk_ros2/build/tham04_rtk_ros2 -- -j24 -l24

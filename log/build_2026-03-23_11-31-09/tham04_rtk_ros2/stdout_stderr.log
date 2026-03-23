@@ -1,0 +1,86 @@
+-- Found ament_cmake: 1.3.13 (/opt/ros/humble/share/ament_cmake/cmake)
+-- Found rclcpp: 16.0.18 (/opt/ros/humble/share/rclcpp/cmake)
+-- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+-- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)
+-- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+-- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+-- Found rmw_fastrtps_cpp: 6.2.10 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+-- Using RMW implementation 'rmw_fastrtps_cpp' as default
+-- Found sensor_msgs: 4.9.1 (/opt/ros/humble/share/sensor_msgs/cmake)
+-- Configuring done
+-- Generating done
+-- Build files have been written to: /home/znb00175/桌面/RTK/tham04_rtk_ros2/build/tham04_rtk_ros2
+[35m[1mConsolidate compiler generated dependencies of target rtk_node[0m
+[ 16%] [32mBuilding C object CMakeFiles/rtk_node.dir/src/rtk_sdk_wrapper.c.o[0m
+[ 33%] [32mBuilding CXX object CMakeFiles/rtk_node.dir/src/rtk_driver.cpp.o[0m
+[ 50%] [32mBuilding CXX object CMakeFiles/rtk_node.dir/src/rtk_node.cpp.o[0m
+In file included from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/src/rtk_sdk_wrapper.c:2[m[K:
+[01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/Interface_rtk/th_rtk_interface.h:94:35:[m[K [01;35m[Kwarning: [m[Kmulti-line comment [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wcomment-Wcomment]8;;[m[K]
+   94 |     char Mode;                    [01;35m[K/[m[K/ 12.Positioning system Mode Indicator: \
+      |                                   [01;35m[K^[m[K
+[01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/../THAM04_RTK_RK3576_SDK/Interface_rtk/th_rtk_interface.h:99:35:[m[K [01;35m[Kwarning: [m[Kmulti-line comment [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wcomment-Wcomment]8;;[m[K]
+   99 |     char Nav_status;              [01;35m[K/[m[K/ 13.Navigational status indicator: \
+      |                                   [01;35m[K^[m[K
+In file included from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/src/rtk_driver.cpp:1[m[K:
+[01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/rtk_driver.h:36:39:[m[K [01;31m[Kerror: [m[K‘[01m[KRTK_LOCATION_RTKData_NMEA[m[K’ does not name a type
+   36 |     static void rtkNmeaCallback(const [01;31m[KRTK_LOCATION_RTKData_NMEA[m[K* nmea_data);
+      |                                       [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/rtk_driver.h:37:39:[m[K [01;31m[Kerror: [m[K‘[01m[KRTK_LOCATION_SPPData_NMEA[m[K’ does not name a type
+   37 |     static void sppNmeaCallback(const [01;31m[KRTK_LOCATION_SPPData_NMEA[m[K* nmea_data);
+      |                                       [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/rtk_driver.h:38:40:[m[K [01;31m[Kerror: [m[K‘[01m[Krtcm_t[m[K’ does not name a type
+   38 |     static void rtcmDataCallback(const [01;31m[Krtcm_t[m[K* rtcm_rover_data, const rtcm_t* rtcm_base_data);
+      |                                        [01;31m[K^~~~~~[m[K
+[01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/rtk_driver.h:38:71:[m[K [01;31m[Kerror: [m[K‘[01m[Krtcm_t[m[K’ does not name a type
+   38 |     static void rtcmDataCallback(const rtcm_t* rtcm_rover_data, const [01;31m[Krtcm_t[m[K* rtcm_base_data);
+      |                                                                       [01;31m[K^~~~~~[m[K
+[01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/src/rtk_driver.cpp:197:6:[m[K [01;31m[Kerror: [m[Kno declaration matches ‘[01m[Kvoid RtkDriver::rtkNmeaCallback(const RTK_LOCATION_RTKData_NMEA*)[m[K’
+  197 | void [01;31m[KRtkDriver[m[K::rtkNmeaCallback(const RTK_LOCATION_RTKData_NMEA* nmea_data) {
+      |      [01;31m[K^~~~~~~~~[m[K
+In file included from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/src/rtk_driver.cpp:1[m[K:
+[01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/rtk_driver.h:36:17:[m[K [01;36m[Knote: [m[Kcandidate is: ‘[01m[Kstatic void RtkDriver::rtkNmeaCallback(const int*)[m[K’
+   36 |     static void [01;36m[KrtkNmeaCallback[m[K(const RTK_LOCATION_RTKData_NMEA* nmea_data);
+      |                 [01;36m[K^~~~~~~~~~~~~~~[m[K
+[01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/rtk_driver.h:12:7:[m[K [01;36m[Knote: [m[K‘[01m[Kclass RtkDriver[m[K’ defined here
+   12 | class [01;36m[KRtkDriver[m[K {
+      |       [01;36m[K^~~~~~~~~[m[K
+[01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/src/rtk_driver.cpp:209:6:[m[K [01;31m[Kerror: [m[Kno declaration matches ‘[01m[Kvoid RtkDriver::sppNmeaCallback(const RTK_LOCATION_SPPData_NMEA*)[m[K’
+  209 | void [01;31m[KRtkDriver[m[K::sppNmeaCallback(const RTK_LOCATION_SPPData_NMEA* nmea_data) {
+      |      [01;31m[K^~~~~~~~~[m[K
+In file included from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/src/rtk_driver.cpp:1[m[K:
+[01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/rtk_driver.h:37:17:[m[K [01;36m[Knote: [m[Kcandidate is: ‘[01m[Kstatic void RtkDriver::sppNmeaCallback(const int*)[m[K’
+   37 |     static void [01;36m[KsppNmeaCallback[m[K(const RTK_LOCATION_SPPData_NMEA* nmea_data);
+      |                 [01;36m[K^~~~~~~~~~~~~~~[m[K
+[01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/rtk_driver.h:12:7:[m[K [01;36m[Knote: [m[K‘[01m[Kclass RtkDriver[m[K’ defined here
+   12 | class [01;36m[KRtkDriver[m[K {
+      |       [01;36m[K^~~~~~~~~[m[K
+[01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/src/rtk_driver.cpp:221:6:[m[K [01;31m[Kerror: [m[Kno declaration matches ‘[01m[Kvoid RtkDriver::rtcmDataCallback(const rtcm_t*, const rtcm_t*)[m[K’
+  221 | void [01;31m[KRtkDriver[m[K::rtcmDataCallback(const rtcm_t* rtcm_rover_data, const rtcm_t* rtcm_base_data) {
+      |      [01;31m[K^~~~~~~~~[m[K
+In file included from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/src/rtk_driver.cpp:1[m[K:
+[01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/rtk_driver.h:38:17:[m[K [01;36m[Knote: [m[Kcandidate is: ‘[01m[Kstatic void RtkDriver::rtcmDataCallback(const int*, const int*)[m[K’
+   38 |     static void [01;36m[KrtcmDataCallback[m[K(const rtcm_t* rtcm_rover_data, const rtcm_t* rtcm_base_data);
+      |                 [01;36m[K^~~~~~~~~~~~~~~~[m[K
+[01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/rtk_driver.h:12:7:[m[K [01;36m[Knote: [m[K‘[01m[Kclass RtkDriver[m[K’ defined here
+   12 | class [01;36m[KRtkDriver[m[K {
+      |       [01;36m[K^~~~~~~~~[m[K
+gmake[2]: *** [CMakeFiles/rtk_node.dir/build.make:90: CMakeFiles/rtk_node.dir/src/rtk_driver.cpp.o] Error 1
+gmake[2]: *** Waiting for unfinished jobs....
+In file included from [01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/src/rtk_node.cpp:3[m[K:
+[01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/rtk_driver.h:36:39:[m[K [01;31m[Kerror: [m[K‘[01m[KRTK_LOCATION_RTKData_NMEA[m[K’ does not name a type
+   36 |     static void rtkNmeaCallback(const [01;31m[KRTK_LOCATION_RTKData_NMEA[m[K* nmea_data);
+      |                                       [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/rtk_driver.h:37:39:[m[K [01;31m[Kerror: [m[K‘[01m[KRTK_LOCATION_SPPData_NMEA[m[K’ does not name a type
+   37 |     static void sppNmeaCallback(const [01;31m[KRTK_LOCATION_SPPData_NMEA[m[K* nmea_data);
+      |                                       [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/rtk_driver.h:38:40:[m[K [01;31m[Kerror: [m[K‘[01m[Krtcm_t[m[K’ does not name a type
+   38 |     static void rtcmDataCallback(const [01;31m[Krtcm_t[m[K* rtcm_rover_data, const rtcm_t* rtcm_base_data);
+      |                                        [01;31m[K^~~~~~[m[K
+[01m[K/home/znb00175/桌面/RTK/tham04_rtk_ros2/include/tham04_rtk/rtk_driver.h:38:71:[m[K [01;31m[Kerror: [m[K‘[01m[Krtcm_t[m[K’ does not name a type
+   38 |     static void rtcmDataCallback(const rtcm_t* rtcm_rover_data, const [01;31m[Krtcm_t[m[K* rtcm_base_data);
+      |                                                                       [01;31m[K^~~~~~[m[K
+gmake[2]: *** [CMakeFiles/rtk_node.dir/build.make:104: CMakeFiles/rtk_node.dir/src/rtk_node.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/rtk_node.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

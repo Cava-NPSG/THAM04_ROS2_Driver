@@ -1,0 +1,9 @@
+[35m[1mConsolidate compiler generated dependencies of target rtk_node[0m
+[ 16%] [32m[1mLinking CXX executable rtk_node[0m
+/usr/bin/ld: ../../../THAM04_RTK_RK3576_SDK/Lib/libRTK_RK3576_O2_T_SDK_V1.0.15.a(myfifo.o): Relocations in generic ELF (EM: 183)
+/usr/bin/ld: ../../../THAM04_RTK_RK3576_SDK/Lib/libRTK_RK3576_O2_T_SDK_V1.0.15.a(myfifo.o): Relocations in generic ELF (EM: 183)
+/usr/bin/ld: ../../../THAM04_RTK_RK3576_SDK/Lib/libRTK_RK3576_O2_T_SDK_V1.0.15.a: error adding symbols: file in wrong format
+collect2: error: ld returned 1 exit status
+gmake[2]: *** [CMakeFiles/rtk_node.dir/build.make:240: rtk_node] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/rtk_node.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2
